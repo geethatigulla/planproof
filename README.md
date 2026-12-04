@@ -1,5 +1,7 @@
 # PlanProof
 
+[![tests](https://github.com/geethatigulla/planproof/actions/workflows/tests.yml/badge.svg)](https://github.com/geethatigulla/planproof/actions/workflows/tests.yml)
+
 **Verified floor plan questions for vision AI, plus a label-free check that proves a model wrong on images nobody has labelled, including yours.**
 
 Innodata AI Hackathon 2026, Track 2 (Visual Task Factory). Image family: architectural floor plans.
@@ -7,6 +9,7 @@ Innodata AI Hackathon 2026, Track 2 (Visual Task Factory). Image family: archite
 ## Quickstart
 
 ```bash
+git clone https://github.com/geethatigulla/planproof && cd planproof
 pip install -r requirements.txt
 python -m planproof demo                      # about 30 s, offline, no key
 python -m planproof ui                        # web app on 127.0.0.1:8770: tour, check your own images, every result
