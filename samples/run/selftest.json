@@ -1,0 +1,28 @@
+{
+  "plans": 20,
+  "unmodified": {
+    "accepted": 20
+  },
+  "mutations": {
+    "drop_door": {
+      "caught": 20
+    },
+    "extra_door": {
+      "caught": 10,
+      "n/a": 10
+    },
+    "move_door": {
+      "n/a": 14,
+      "caught": 6
+    },
+    "shift_wall_0.5m": {
+      "caught": 20
+    },
+    "remove_wall": {
+      "caught": 20
+    },
+    "swap_labels (no OCR)": {
+      "missed": 20
+    }
+  }
+}

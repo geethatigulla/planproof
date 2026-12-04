@@ -1,0 +1,42 @@
+# python -m planproof audit (full: rebuild + test suite), run on the full sets in out/
+files on disk match manifest: tasks True, images 236/236
+tasks.jsonl identical : True
+images identical      : 236/236
+REPEATABILITY: PASS
+RedLite run audit-19:
+	model  : replay-gemini-gemini-3.5-flash-lite
+	dataset: planproof-run200
+	metric : planproof-grade
+
+	Data digest: f7b52354b98a63099500f712bc6956b9797bf747d3e656fe6330f6ca095df9aa
+	Score summary: 0.661 (#317, 0.0-1.0)
+
+
+claim                                                  recomputed  README + docs/
+task count                                                    864  PASS
+image count                                                   236  PASS
+repeatability (regenerate + compare hashes)                  PASS  PASS
+structural corruptions caught                             148/148  PASS
+untouched drawings accepted                                 40/40  PASS
+most-common-answer baseline                                 26.9%  PASS
+gemini-gemini-3.5-flash-lite accuracy with image            63.4%  PASS
+gemini-gemini-3.5-flash-lite accuracy without image         14.7%  PASS
+direction accuracy, arrow up                                  86%  PASS
+direction right with arrow turned                            0/16  PASS
+area questions, sizes printed                                 95%  PASS
+area questions, scale bar only                                54%  PASS
+twin pairs both right                                         45%  PASS
+redlite replay equals our score                             0.661  PASS
+meta_dir: provably wrong without a key                      86/86  PASS
+meta_dir: real errors caught without a key                  86/86  PASS
+meta_dir: false alarms                                          0  PASS
+meta_dir: right as drawn (arrow turned)                      0/42  PASS
+meta_dir: right after turning north-up                      34/42  PASS
+meta_dir: right north-up                                    35/44  PASS
+meta_dir: right after turning 90                             0/44  PASS
+meta_mix: provably wrong without a key                      23/45  PASS
+meta_mix: real errors caught without a key                  23/25  PASS
+meta_mix: false alarms                                          0  PASS
+test suite                                             446 passed  PASS
+
+25/25 claims PASS

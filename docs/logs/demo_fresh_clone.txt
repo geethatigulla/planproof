@@ -1,0 +1,118 @@
+# python -m planproof demo, run in a fresh copy of the repository with no out/ folder and no API key
+
+===== 1/9 generate floor plans + verified questions =====
+PlanProof: generating 50 plans (seed=7) -> out/demo
+  25/50 plans, 108 tasks
+  50/50 plans, 216 tasks
+{
+  "counts": {
+    "plans_accepted": 50,
+    "images": 59,
+    "tasks": 216,
+    "by_family": {
+      "doors_of_room": 21,
+      "room_count": 22,
+      "area_audit": 22,
+      "extreme_room": 21,
+      "entrance_room": 22,
+      "room_area": 21,
+      "connected_rooms": 22,
+      "total_doors": 22,
+      "door_path": 22,
+      "direction": 21
+    },
+    "by_tier": {
+      "medium": 74,
+      "easy": 67,
+      "hard": 75
+    },
+    "by_skill": {
+      "counting": 65,
+      "audit": 22,
+      "comparison": 21,
+      "reading": 22,
+      "measurement": 21,
+      "topology": 44,
+      "spatial": 21
+    }
+  },
+  "funnel": {
+    "accepted_plans": 50,
+    "candidates": 85,
+    "q_ambiguous:extreme_room": 11,
+    "reject:bad_aspect": 34,
+    "reject:unreachable_room": 1,
+    "tasks": 216,
+    "twin_pairs": 9,
+    "twin_reject:twin_no_candidate": 2
+  }
+}
+
+===== 2/9 repeatability: rebuild and compare every hash =====
+files on disk match manifest: tasks True, images 59/59
+tasks.jsonl identical : True
+images identical      : 59/59
+REPEATABILITY: PASS
+
+===== 3/9 break drawings on purpose: does the checker notice? =====
+Verifier mutation test on 20 plans: corrupt the drawing, keep the claimed truth.
+
+unmodified drawings accepted: 20/20
+
+mutation                  caught  missed   n/a   catch rate
+drop_door                     20       0     0   100.0%
+extra_door                    10       0    10   100.0%
+move_door                      6       0    14   100.0%
+shift_wall_0.5m               20       0     0   100.0%
+remove_wall                   20       0     0   100.0%
+swap_labels (no OCR)           0      20     0   0.0%
+
+saved -> out/demo/selftest.json
+
+===== 4/9 guessing baseline (most common answer, no image) =====
+[prior-majority] 216 tasks, 0 cached, 216 to run
+  20/216 done (0 errors)
+  40/216 done (0 errors)
+  60/216 done (0 errors)
+  80/216 done (0 errors)
+  100/216 done (0 errors)
+  120/216 done (0 errors)
+  140/216 done (0 errors)
+  160/216 done (0 errors)
+  180/216 done (0 errors)
+  200/216 done (0 errors)
+  216/216 done (0 errors)
+responses -> out\demo\evals\prior-majority
+prior-majority                                n=216   accuracy=30.1%  score=0.317
+report -> out\demo\report.md
+
+===== 5/9 label-free set: same questions on turned / bordered / JPEG copies =====
+metamorphic set: 20 questions x 6 versions = 137 tasks, 109 images -> out\demo\labelfree
+
+===== 6/9 label-free set is repeatable =====
+files on disk match manifest: tasks True, images 109/109
+tasks.jsonl identical : True
+images identical      : 109/109
+REPEATABILITY: PASS
+
+===== 7/9 same baseline scored through Innodata redlite =====
+RedLite run demo-baseline-1:
+	model  : replay-prior-majority
+	dataset: planproof-demo
+	metric : planproof-grade
+  0%|          | 0/216 [00:00<?, ?it/s]100%|##########| 216/216 [00:00<00:00, 49224.11it/s]
+
+	Data digest: 7b27ee6314cecdae5e196bddd9c1b2ed5eba15913eccd4a71a2cb94373098014
+	Score summary: 0.317 (#216, 0.0-1.0)
+
+redlite run demo-baseline-1: model=replay-prior-majority dataset=planproof-demo metric=planproof-grade
+mean score 0.317 over 216 items  (stored in out/demo/redlite/demo-baseline-1)
+
+===== 8/9 report =====
+prior-majority                                n=216   accuracy=30.1%  score=0.317
+report -> out\demo\report.md
+
+===== 9/9 dashboard =====
+dashboard -> out\demo\dashboard.html
+
+Done. Open out/demo/dashboard.html

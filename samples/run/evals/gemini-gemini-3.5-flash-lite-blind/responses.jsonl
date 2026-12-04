@@ -1,0 +1,33 @@
+{"id": "fp00002_q0", "reply": "1", "error": null, "latency_s": 0.71, "parsed": 1, "correct": true, "score": 1.0}
+{"id": "fp00002_q1", "reply": "SW", "error": null, "latency_s": 0.61, "parsed": "SW", "correct": false, "score": 0.0}
+{"id": "fp00003_q0", "reply": "SW", "error": null, "latency_s": 0.84, "parsed": "SW", "correct": false, "score": 0.0}
+{"id": "fp00004_q0", "reply": "Please provide the image of the floor plan so I can accurately determine which room has the smallest floor area.", "error": null, "latency_s": 1.0, "parsed": null, "correct": false, "score": 0.0}
+{"id": "fp00004_q1", "reply": "12.5", "error": null, "latency_s": 0.78, "parsed": 12.5, "correct": false, "score": 0.0, "rel_error": 0.5726}
+{"id": "fp00004_q2", "reply": "Porch", "error": null, "latency_s": 0.88, "parsed": null, "correct": false, "score": 0.0}
+{"id": "fp00005_q0", "reply": "15", "error": null, "latency_s": 0.87, "parsed": 15.0, "correct": false, "score": 0.0, "rel_error": 0.5804}
+{"id": "fp00005_q3", "reply": "Porch", "error": null, "latency_s": 1.0, "parsed": null, "correct": false, "score": 0.0}
+{"id": "fp00006_q0", "reply": "10", "error": null, "latency_s": 1.0, "parsed": 10, "correct": false, "score": 0.0}
+{"id": "fp00006_q3", "reply": "Yes", "error": null, "latency_s": 0.96, "parsed": "yes", "correct": false, "score": 0.0}
+{"id": "fp00007_q2", "reply": "12", "error": null, "latency_s": 0.79, "parsed": 12.0, "correct": false, "score": 0.0, "rel_error": 0.2381}
+{"id": "fp00008_q2", "reply": "NW", "error": null, "latency_s": 0.76, "parsed": "NW", "correct": false, "score": 0.0}
+{"id": "fp00008_q3", "reply": "Bathroom, Hallway", "error": null, "latency_s": 16.55, "parsed": ["Bathroom"], "correct": false, "score": 0.0}
+{"id": "fp00009_q1", "reply": "0", "error": null, "latency_s": 0.74, "parsed": 0, "correct": false, "score": 0.0}
+{"id": "fp00009_q3", "reply": "6.5", "error": null, "latency_s": 16.9, "parsed": 6.5, "correct": false, "score": 0.0, "rel_error": 0.5185}
+{"id": "fp00011_q1", "reply": "Yes", "error": null, "latency_s": 16.59, "parsed": "yes", "correct": false, "score": 0.0}
+{"id": "fp00011_q3", "reply": "Living Room", "error": null, "latency_s": 1.73, "parsed": "Living Room", "correct": false, "score": 0.0}
+{"id": "fp00011_t_p1", "reply": "No", "error": null, "latency_s": 0.81, "parsed": "no", "correct": false, "score": 0.0}
+{"id": "fp00012_q0", "reply": "Bathroom 1, Walk-in Closet 1", "error": null, "latency_s": 0.8, "parsed": ["Bathroom 1"], "correct": false, "score": 0.5}
+{"id": "fp00012_q1", "reply": "0", "error": null, "latency_s": 0.83, "parsed": 0, "correct": false, "score": 0.0}
+{"id": "fp00012_q2", "reply": "14.5", "error": null, "latency_s": 0.82, "parsed": 14.5, "correct": false, "score": 0.0, "rel_error": 0.45}
+{"id": "fp00012_q3", "reply": "1", "error": null, "latency_s": 1.1, "parsed": 1, "correct": false, "score": 0.0}
+{"id": "fp00014_q1", "reply": "Please provide the floor plan or image so I can identify the correct room name.", "error": null, "latency_s": 1.0, "parsed": null, "correct": false, "score": 0.0}
+{"id": "fp00014_q3", "reply": "12", "error": null, "latency_s": 0.92, "parsed": 12, "correct": false, "score": 0.0}
+{"id": "fp00015_q0", "reply": "Bathroom", "error": null, "latency_s": 0.73, "parsed": "Bathroom", "correct": false, "score": 0.0}
+{"id": "fp00016_q0", "reply": "NW", "error": null, "latency_s": 1.19, "parsed": "NW", "correct": false, "score": 0.0}
+{"id": "fp00017_q1", "reply": "0", "error": null, "latency_s": 0.8, "parsed": 0, "correct": false, "score": 0.0}
+{"id": "fp00017_q3", "reply": "Kitchen, Living Room, Hallway", "error": null, "latency_s": 0.94, "parsed": ["Kitchen", "Living Room"], "correct": false, "score": 0.5}
+{"id": "fp00018_q1", "reply": "1", "error": null, "latency_s": 0.82, "parsed": 1, "correct": true, "score": 1.0}
+{"id": "fp00018_q2", "reply": "Yes", "error": null, "latency_s": 6.11, "parsed": "yes", "correct": false, "score": 0.0}
+{"id": "fp00018_q3", "reply": "Porch", "error": null, "latency_s": 6.29, "parsed": null, "correct": false, "score": 0.0}
+{"id": "fp00018_t_p1", "reply": "Yes", "error": null, "latency_s": 37.31, "parsed": "yes", "correct": true, "score": 1.0}
+{"id": "fp00019_q0", "reply": "NW", "error": null, "latency_s": 37.18, "parsed": "NW", "correct": false, "score": 0.0}

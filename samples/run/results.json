@@ -1,0 +1,1057 @@
+{
+  "models": {
+    "gemini-gemini-3.5-flash-lite": {
+      "overall": {
+        "n": 33,
+        "acc": 0.5758,
+        "score": 0.6313
+      },
+      "blind": false,
+      "by_family": {
+        "area_audit": {
+          "n": 5,
+          "acc": 0.8,
+          "score": 0.8
+        },
+        "connected_rooms": {
+          "n": 3,
+          "acc": 0.0,
+          "score": 0.6111
+        },
+        "direction": {
+          "n": 5,
+          "acc": 0.4,
+          "score": 0.4
+        },
+        "door_path": {
+          "n": 1,
+          "acc": 1.0,
+          "score": 1.0
+        },
+        "doors_of_room": {
+          "n": 1,
+          "acc": 0.0,
+          "score": 0.0
+        },
+        "entrance_room": {
+          "n": 4,
+          "acc": 1.0,
+          "score": 1.0
+        },
+        "extreme_room": {
+          "n": 3,
+          "acc": 0.6667,
+          "score": 0.6667
+        },
+        "room_area": {
+          "n": 5,
+          "acc": 0.6,
+          "score": 0.6
+        },
+        "room_count": {
+          "n": 3,
+          "acc": 0.6667,
+          "score": 0.6667
+        },
+        "total_doors": {
+          "n": 3,
+          "acc": 0.3333,
+          "score": 0.3333
+        }
+      },
+      "by_skill": {
+        "audit": {
+          "n": 5,
+          "acc": 0.8,
+          "score": 0.8
+        },
+        "comparison": {
+          "n": 3,
+          "acc": 0.6667,
+          "score": 0.6667
+        },
+        "counting": {
+          "n": 7,
+          "acc": 0.4286,
+          "score": 0.4286
+        },
+        "measurement": {
+          "n": 5,
+          "acc": 0.6,
+          "score": 0.6
+        },
+        "reading": {
+          "n": 4,
+          "acc": 1.0,
+          "score": 1.0
+        },
+        "spatial": {
+          "n": 5,
+          "acc": 0.4,
+          "score": 0.4
+        },
+        "topology": {
+          "n": 4,
+          "acc": 0.25,
+          "score": 0.7084
+        }
+      },
+      "by_tier": {
+        "easy": {
+          "n": 8,
+          "acc": 0.75,
+          "score": 0.8333
+        },
+        "hard": {
+          "n": 12,
+          "acc": 0.3333,
+          "score": 0.3333
+        },
+        "medium": {
+          "n": 13,
+          "acc": 0.6923,
+          "score": 0.7821
+        }
+      },
+      "curves": {
+        "n_rooms": {
+          "3-4": {
+            "n": 7,
+            "acc": 0.8571,
+            "score": 0.8571
+          },
+          "5-6": {
+            "n": 10,
+            "acc": 0.5,
+            "score": 0.5667
+          },
+          "7-8": {
+            "n": 10,
+            "acc": 0.5,
+            "score": 0.6167
+          },
+          "9-10": {
+            "n": 6,
+            "acc": 0.5,
+            "score": 0.5
+          }
+        },
+        "degrade": {
+          "0": {
+            "n": 14,
+            "acc": 0.5714,
+            "score": 0.619
+          },
+          "1": {
+            "n": 11,
+            "acc": 0.8182,
+            "score": 0.8636
+          },
+          "2": {
+            "n": 3,
+            "acc": 0.0,
+            "score": 0.2222
+          },
+          "3": {
+            "n": 5,
+            "acc": 0.4,
+            "score": 0.4
+          }
+        },
+        "show_dims (area tasks)": {
+          "False": {
+            "n": 7,
+            "acc": 0.4286,
+            "score": 0.4286
+          },
+          "True": {
+            "n": 6,
+            "acc": 1.0,
+            "score": 1.0
+          }
+        },
+        "compass_rot (direction tasks)": {
+          "0": {
+            "n": 2,
+            "acc": 1.0,
+            "score": 1.0
+          },
+          "270": {
+            "n": 1,
+            "acc": 0.0,
+            "score": 0.0
+          },
+          "90": {
+            "n": 2,
+            "acc": 0.0,
+            "score": 0.0
+          }
+        },
+        "abbrev": {
+          "False": {
+            "n": 18,
+            "acc": 0.4444,
+            "score": 0.4815
+          },
+          "True": {
+            "n": 15,
+            "acc": 0.7333,
+            "score": 0.8111
+          }
+        }
+      },
+      "twins": {
+        "pairs": 2,
+        "both_correct": 0.5,
+        "one_correct": 0.5,
+        "same_reply_both": 0.5
+      },
+      "failure_examples": {
+        "direction": [
+          {
+            "id": "fp00002_q1",
+            "image": "images/fp00002.png",
+            "question": "Using the north arrow, in which compass direction is the Kitchen from the Bedroom? Answer with one of N, NE, E, SE, S, SW, W, NW.",
+            "gold": "S",
+            "reply": "W"
+          },
+          {
+            "id": "fp00003_q0",
+            "image": "images/fp00003.png",
+            "question": "Using the north arrow, in which compass direction is the Bathroom 1 from the Bedroom 1? Answer with one of N, NE, E, SE, S, SW, W, NW.",
+            "gold": "SE",
+            "reply": "SW"
+          }
+        ],
+        "total_doors": [
+          {
+            "id": "fp00006_q0",
+            "image": "images/fp00006.png",
+            "question": "How many doors (door openings) are there in this floor plan in total, including the main entrance?",
+            "gold": 11,
+            "reply": "13"
+          },
+          {
+            "id": "fp00014_q3",
+            "image": "images/fp00014.png",
+            "question": "How many doors (door openings) are there in this floor plan in total, including the main entrance?",
+            "gold": 10,
+            "reply": "11"
+          }
+        ],
+        "room_area": [
+          {
+            "id": "fp00007_q2",
+            "image": "images/fp00007.png",
+            "question": "What is the floor area of the Bedroom 2 in square metres, measured to wall centre-lines?",
+            "gold": 15.75,
+            "reply": "To determine the floor area of **Bedroom 2**, let's use the visual scale bar provided at the bottom of the floor plan.\n\n1. **Scale Analysis:**\n   - The scale bar shows lengths from $0$ to $4$ metres, "
+          },
+          {
+            "id": "fp00009_q3",
+            "image": "images/fp00009.png",
+            "question": "What is the floor area of the Bathroom 1 in square metres, measured to wall centre-lines?",
+            "gold": 13.5,
+            "reply": "12.0"
+          }
+        ],
+        "connected_rooms": [
+          {
+            "id": "fp00008_q3",
+            "image": "images/fp00008.png",
+            "question": "Which rooms can you walk into directly from the Bedroom 3 through a single door? List every such room (do not include 'outside').",
+            "gold": [
+              "Kitchen",
+              "Living Room"
+            ],
+            "reply": "Living Room"
+          },
+          {
+            "id": "fp00012_q0",
+            "image": "images/fp00012.png",
+            "question": "Which rooms can you walk into directly from the Bedroom 1 through a single door? List every such room (do not include 'outside').",
+            "gold": [
+              "Bathroom 1",
+              "Bedroom 2",
+              "Kitchen"
+            ],
+            "reply": "Kitchen"
+          }
+        ],
+        "extreme_room": [
+          {
+            "id": "fp00011_q3",
+            "image": "images/fp00011.png",
+            "question": "Which room has the largest floor area?",
+            "gold": "Bedroom 1",
+            "reply": "Living Room"
+          }
+        ],
+        "area_audit": [
+          {
+            "id": "fp00011_t_p1",
+            "image": "images/fp00011_t.png",
+            "question": "The header states the sum of all room areas. Using the room sizes shown in the drawing, is that stated total correct to within 5%? Answer yes or no.",
+            "gold": "yes",
+            "reply": "No"
+          }
+        ],
+        "room_count": [
+          {
+            "id": "fp00017_q1",
+            "image": "images/fp00017.png",
+            "question": "How many rooms are shown in this floor plan? Count every enclosed room, including bathrooms and stores.",
+            "gold": 6,
+            "reply": "5"
+          }
+        ],
+        "doors_of_room": [
+          {
+            "id": "fp00018_q1",
+            "image": "images/fp00018.png",
+            "question": "How many doors open into the Bedroom 2? Count every door in its walls, including any door to the outside.",
+            "gold": 1,
+            "reply": "2"
+          }
+        ]
+      }
+    },
+    "gemini-gemini-3.5-flash-lite-blind": {
+      "overall": {
+        "n": 33,
+        "acc": 0.0909,
+        "score": 0.1212
+      },
+      "blind": true,
+      "by_family": {
+        "area_audit": {
+          "n": 5,
+          "acc": 0.2,
+          "score": 0.2
+        },
+        "connected_rooms": {
+          "n": 3,
+          "acc": 0.0,
+          "score": 0.3333
+        },
+        "direction": {
+          "n": 5,
+          "acc": 0.0,
+          "score": 0.0
+        },
+        "door_path": {
+          "n": 1,
+          "acc": 1.0,
+          "score": 1.0
+        },
+        "doors_of_room": {
+          "n": 1,
+          "acc": 1.0,
+          "score": 1.0
+        },
+        "entrance_room": {
+          "n": 4,
+          "acc": 0.0,
+          "score": 0.0
+        },
+        "extreme_room": {
+          "n": 3,
+          "acc": 0.0,
+          "score": 0.0
+        },
+        "room_area": {
+          "n": 5,
+          "acc": 0.0,
+          "score": 0.0
+        },
+        "room_count": {
+          "n": 3,
+          "acc": 0.0,
+          "score": 0.0
+        },
+        "total_doors": {
+          "n": 3,
+          "acc": 0.0,
+          "score": 0.0
+        }
+      },
+      "by_skill": {
+        "audit": {
+          "n": 5,
+          "acc": 0.2,
+          "score": 0.2
+        },
+        "comparison": {
+          "n": 3,
+          "acc": 0.0,
+          "score": 0.0
+        },
+        "counting": {
+          "n": 7,
+          "acc": 0.1429,
+          "score": 0.1429
+        },
+        "measurement": {
+          "n": 5,
+          "acc": 0.0,
+          "score": 0.0
+        },
+        "reading": {
+          "n": 4,
+          "acc": 0.0,
+          "score": 0.0
+        },
+        "spatial": {
+          "n": 5,
+          "acc": 0.0,
+          "score": 0.0
+        },
+        "topology": {
+          "n": 4,
+          "acc": 0.25,
+          "score": 0.5
+        }
+      },
+      "by_tier": {
+        "easy": {
+          "n": 8,
+          "acc": 0.0,
+          "score": 0.0625
+        },
+        "hard": {
+          "n": 12,
+          "acc": 0.0,
+          "score": 0.0
+        },
+        "medium": {
+          "n": 13,
+          "acc": 0.2308,
+          "score": 0.2692
+        }
+      },
+      "curves": {
+        "n_rooms": {
+          "3-4": {
+            "n": 7,
+            "acc": 0.1429,
+            "score": 0.1429
+          },
+          "5-6": {
+            "n": 10,
+            "acc": 0.2,
+            "score": 0.25
+          },
+          "7-8": {
+            "n": 10,
+            "acc": 0.0,
+            "score": 0.05
+          },
+          "9-10": {
+            "n": 6,
+            "acc": 0.0,
+            "score": 0.0
+          }
+        },
+        "degrade": {
+          "0": {
+            "n": 14,
+            "acc": 0.0714,
+            "score": 0.1071
+          },
+          "1": {
+            "n": 11,
+            "acc": 0.1818,
+            "score": 0.2273
+          },
+          "2": {
+            "n": 3,
+            "acc": 0.0,
+            "score": 0.0
+          },
+          "3": {
+            "n": 5,
+            "acc": 0.0,
+            "score": 0.0
+          }
+        },
+        "show_dims (area tasks)": {
+          "False": {
+            "n": 7,
+            "acc": 0.0,
+            "score": 0.0
+          },
+          "True": {
+            "n": 6,
+            "acc": 0.1667,
+            "score": 0.1667
+          }
+        },
+        "compass_rot (direction tasks)": {
+          "0": {
+            "n": 2,
+            "acc": 0.0,
+            "score": 0.0
+          },
+          "270": {
+            "n": 1,
+            "acc": 0.0,
+            "score": 0.0
+          },
+          "90": {
+            "n": 2,
+            "acc": 0.0,
+            "score": 0.0
+          }
+        },
+        "abbrev": {
+          "False": {
+            "n": 18,
+            "acc": 0.0556,
+            "score": 0.0556
+          },
+          "True": {
+            "n": 15,
+            "acc": 0.1333,
+            "score": 0.2
+          }
+        }
+      },
+      "twins": {
+        "pairs": 2,
+        "both_correct": 0.0,
+        "one_correct": 0.5,
+        "same_reply_both": 0.5
+      },
+      "failure_examples": {
+        "direction": [
+          {
+            "id": "fp00002_q1",
+            "image": "images/fp00002.png",
+            "question": "Using the north arrow, in which compass direction is the Kitchen from the Bedroom? Answer with one of N, NE, E, SE, S, SW, W, NW.",
+            "gold": "S",
+            "reply": "SW"
+          },
+          {
+            "id": "fp00003_q0",
+            "image": "images/fp00003.png",
+            "question": "Using the north arrow, in which compass direction is the Bathroom 1 from the Bedroom 1? Answer with one of N, NE, E, SE, S, SW, W, NW.",
+            "gold": "SE",
+            "reply": "SW"
+          }
+        ],
+        "extreme_room": [
+          {
+            "id": "fp00004_q0",
+            "image": "images/fp00004.png",
+            "question": "Which room has the smallest floor area?",
+            "gold": "Living Room",
+            "reply": "Please provide the image of the floor plan so I can accurately determine which room has the smallest floor area."
+          },
+          {
+            "id": "fp00011_q3",
+            "image": "images/fp00011.png",
+            "question": "Which room has the largest floor area?",
+            "gold": "Bedroom 1",
+            "reply": "Living Room"
+          }
+        ],
+        "room_area": [
+          {
+            "id": "fp00004_q1",
+            "image": "images/fp00004.png",
+            "question": "What is the floor area of the Kitchen in square metres, measured to wall centre-lines?",
+            "gold": 29.25,
+            "reply": "12.5"
+          },
+          {
+            "id": "fp00005_q0",
+            "image": "images/fp00005.png",
+            "question": "What is the floor area of the Bedroom in square metres, measured to wall centre-lines?",
+            "gold": 35.75,
+            "reply": "15"
+          }
+        ],
+        "entrance_room": [
+          {
+            "id": "fp00004_q2",
+            "image": "images/fp00004.png",
+            "question": "The main entrance door (the only door in an outer wall) opens into which room?",
+            "gold": "Kitchen",
+            "reply": "Porch"
+          },
+          {
+            "id": "fp00005_q3",
+            "image": "images/fp00005.png",
+            "question": "The main entrance door (the only door in an outer wall) opens into which room?",
+            "gold": "Living Room",
+            "reply": "Porch"
+          }
+        ],
+        "total_doors": [
+          {
+            "id": "fp00006_q0",
+            "image": "images/fp00006.png",
+            "question": "How many doors (door openings) are there in this floor plan in total, including the main entrance?",
+            "gold": 11,
+            "reply": "10"
+          },
+          {
+            "id": "fp00012_q3",
+            "image": "images/fp00012.png",
+            "question": "How many doors (door openings) are there in this floor plan in total, including the main entrance?",
+            "gold": 10,
+            "reply": "1"
+          }
+        ],
+        "area_audit": [
+          {
+            "id": "fp00006_q3",
+            "image": "images/fp00006.png",
+            "question": "The header states the sum of all room areas. Using the room sizes shown in the drawing, is that stated total correct to within 5%? Answer yes or no.",
+            "gold": "no",
+            "reply": "Yes"
+          },
+          {
+            "id": "fp00011_q1",
+            "image": "images/fp00011.png",
+            "question": "The header states the sum of all room areas. Using the room sizes shown in the drawing, is that stated total correct to within 5%? Answer yes or no.",
+            "gold": "no",
+            "reply": "Yes"
+          }
+        ],
+        "connected_rooms": [
+          {
+            "id": "fp00008_q3",
+            "image": "images/fp00008.png",
+            "question": "Which rooms can you walk into directly from the Bedroom 3 through a single door? List every such room (do not include 'outside').",
+            "gold": [
+              "Kitchen",
+              "Living Room"
+            ],
+            "reply": "Bathroom, Hallway"
+          },
+          {
+            "id": "fp00012_q0",
+            "image": "images/fp00012.png",
+            "question": "Which rooms can you walk into directly from the Bedroom 1 through a single door? List every such room (do not include 'outside').",
+            "gold": [
+              "Bathroom 1",
+              "Bedroom 2",
+              "Kitchen"
+            ],
+            "reply": "Bathroom 1, Walk-in Closet 1"
+          }
+        ],
+        "room_count": [
+          {
+            "id": "fp00009_q1",
+            "image": "images/fp00009.png",
+            "question": "How many rooms are shown in this floor plan? Count every enclosed room, including bathrooms and stores.",
+            "gold": 8,
+            "reply": "0"
+          },
+          {
+            "id": "fp00012_q1",
+            "image": "images/fp00012.png",
+            "question": "How many rooms are shown in this floor plan? Count every enclosed room, including bathrooms and stores.",
+            "gold": 8,
+            "reply": "0"
+          }
+        ]
+      }
+    },
+    "prior-majority": {
+      "overall": {
+        "n": 86,
+        "acc": 0.1744,
+        "score": 0.1977
+      },
+      "blind": false,
+      "by_family": {
+        "area_audit": {
+          "n": 11,
+          "acc": 0.4545,
+          "score": 0.4545
+        },
+        "connected_rooms": {
+          "n": 8,
+          "acc": 0.125,
+          "score": 0.375
+        },
+        "direction": {
+          "n": 8,
+          "acc": 0.125,
+          "score": 0.125
+        },
+        "door_path": {
+          "n": 9,
+          "acc": 0.2222,
+          "score": 0.2222
+        },
+        "doors_of_room": {
+          "n": 8,
+          "acc": 0.375,
+          "score": 0.375
+        },
+        "entrance_room": {
+          "n": 8,
+          "acc": 0.375,
+          "score": 0.375
+        },
+        "extreme_room": {
+          "n": 8,
+          "acc": 0.0,
+          "score": 0.0
+        },
+        "room_area": {
+          "n": 8,
+          "acc": 0.0,
+          "score": 0.0
+        },
+        "room_count": {
+          "n": 9,
+          "acc": 0.0,
+          "score": 0.0
+        },
+        "total_doors": {
+          "n": 9,
+          "acc": 0.0,
+          "score": 0.0
+        }
+      },
+      "by_skill": {
+        "audit": {
+          "n": 11,
+          "acc": 0.4545,
+          "score": 0.4545
+        },
+        "comparison": {
+          "n": 8,
+          "acc": 0.0,
+          "score": 0.0
+        },
+        "counting": {
+          "n": 26,
+          "acc": 0.1154,
+          "score": 0.1154
+        },
+        "measurement": {
+          "n": 8,
+          "acc": 0.0,
+          "score": 0.0
+        },
+        "reading": {
+          "n": 8,
+          "acc": 0.375,
+          "score": 0.375
+        },
+        "spatial": {
+          "n": 8,
+          "acc": 0.125,
+          "score": 0.125
+        },
+        "topology": {
+          "n": 17,
+          "acc": 0.1765,
+          "score": 0.2941
+        }
+      },
+      "by_tier": {
+        "easy": {
+          "n": 25,
+          "acc": 0.16,
+          "score": 0.1867
+        },
+        "hard": {
+          "n": 27,
+          "acc": 0.1852,
+          "score": 0.1852
+        },
+        "medium": {
+          "n": 34,
+          "acc": 0.1765,
+          "score": 0.2157
+        }
+      },
+      "curves": {
+        "n_rooms": {
+          "3-4": {
+            "n": 12,
+            "acc": 0.1667,
+            "score": 0.2222
+          },
+          "5-6": {
+            "n": 26,
+            "acc": 0.1923,
+            "score": 0.1923
+          },
+          "7-8": {
+            "n": 24,
+            "acc": 0.1667,
+            "score": 0.2222
+          },
+          "9-10": {
+            "n": 24,
+            "acc": 0.1667,
+            "score": 0.1667
+          }
+        },
+        "degrade": {
+          "0": {
+            "n": 39,
+            "acc": 0.1538,
+            "score": 0.1709
+          },
+          "1": {
+            "n": 27,
+            "acc": 0.1481,
+            "score": 0.1728
+          },
+          "2": {
+            "n": 8,
+            "acc": 0.375,
+            "score": 0.4583
+          },
+          "3": {
+            "n": 12,
+            "acc": 0.1667,
+            "score": 0.1667
+          }
+        },
+        "show_dims (area tasks)": {
+          "False": {
+            "n": 14,
+            "acc": 0.1429,
+            "score": 0.1429
+          },
+          "True": {
+            "n": 13,
+            "acc": 0.2308,
+            "score": 0.2308
+          }
+        },
+        "compass_rot (direction tasks)": {
+          "0": {
+            "n": 2,
+            "acc": 0.0,
+            "score": 0.0
+          },
+          "180": {
+            "n": 1,
+            "acc": 0.0,
+            "score": 0.0
+          },
+          "270": {
+            "n": 2,
+            "acc": 0.5,
+            "score": 0.5
+          },
+          "90": {
+            "n": 3,
+            "acc": 0.0,
+            "score": 0.0
+          }
+        },
+        "abbrev": {
+          "False": {
+            "n": 57,
+            "acc": 0.1754,
+            "score": 0.1988
+          },
+          "True": {
+            "n": 29,
+            "acc": 0.1724,
+            "score": 0.1954
+          }
+        }
+      },
+      "twins": {
+        "pairs": 4,
+        "both_correct": 0.0,
+        "one_correct": 1.0,
+        "same_reply_both": 1.0
+      },
+      "failure_examples": {
+        "room_count": [
+          {
+            "id": "fp00000_q1",
+            "image": "images/fp00000.png",
+            "question": "How many rooms are shown in this floor plan? Count every enclosed room, including bathrooms and stores.",
+            "gold": 7,
+            "reply": "4"
+          },
+          {
+            "id": "fp00003_q2",
+            "image": "images/fp00003.png",
+            "question": "How many rooms are shown in this floor plan? Count every enclosed room, including bathrooms and stores.",
+            "gold": 8,
+            "reply": "4"
+          }
+        ],
+        "area_audit": [
+          {
+            "id": "fp00000_q2",
+            "image": "images/fp00000.png",
+            "question": "The header states the sum of all room areas. Using the room sizes shown in the drawing, is that stated total correct to within 5%? Answer yes or no.",
+            "gold": "yes",
+            "reply": "no"
+          },
+          {
+            "id": "fp00001_t_p1",
+            "image": "images/fp00001_t.png",
+            "question": "The header states the sum of all room areas. Using the room sizes shown in the drawing, is that stated total correct to within 5%? Answer yes or no.",
+            "gold": "yes",
+            "reply": "no"
+          }
+        ],
+        "extreme_room": [
+          {
+            "id": "fp00000_q3",
+            "image": "images/fp00000.png",
+            "question": "Which room has the largest floor area?",
+            "gold": "Dining",
+            "reply": "Bedroom"
+          },
+          {
+            "id": "fp00004_q0",
+            "image": "images/fp00004.png",
+            "question": "Which room has the smallest floor area?",
+            "gold": "Living Room",
+            "reply": "Bedroom"
+          }
+        ],
+        "entrance_room": [
+          {
+            "id": "fp00001_q0",
+            "image": "images/fp00001.png",
+            "question": "The main entrance door (the only door in an outer wall) opens into which room?",
+            "gold": "Kitchen",
+            "reply": "Living Room"
+          },
+          {
+            "id": "fp00004_q2",
+            "image": "images/fp00004.png",
+            "question": "The main entrance door (the only door in an outer wall) opens into which room?",
+            "gold": "Kitchen",
+            "reply": "Living Room"
+          }
+        ],
+        "room_area": [
+          {
+            "id": "fp00001_q1",
+            "image": "images/fp00001.png",
+            "question": "What is the floor area of the Living Room in square metres, measured to wall centre-lines?",
+            "gold": 30.0,
+            "reply": "12.0"
+          },
+          {
+            "id": "fp00004_q1",
+            "image": "images/fp00004.png",
+            "question": "What is the floor area of the Kitchen in square metres, measured to wall centre-lines?",
+            "gold": 29.25,
+            "reply": "12.0"
+          }
+        ],
+        "connected_rooms": [
+          {
+            "id": "fp00001_q2",
+            "image": "images/fp00001.png",
+            "question": "Which rooms can you walk into directly from the Kitchen through a single door? List every such room (do not include 'outside').",
+            "gold": [
+              "Bedroom 2"
+            ],
+            "reply": "Living Room"
+          },
+          {
+            "id": "fp00004_q3",
+            "image": "images/fp00004.png",
+            "question": "Which rooms can you walk into directly from the Kitchen through a single door? List every such room (do not include 'outside').",
+            "gold": [
+              "Bedroom",
+              "Living Room"
+            ],
+            "reply": "Living Room"
+          }
+        ],
+        "total_doors": [
+          {
+            "id": "fp00001_q3",
+            "image": "images/fp00001.png",
+            "question": "How many doors (door openings) are there in this floor plan in total, including the main entrance?",
+            "gold": 10,
+            "reply": "4"
+          },
+          {
+            "id": "fp00002_q2",
+            "image": "images/fp00002.png",
+            "question": "How many doors (door openings) are there in this floor plan in total, including the main entrance?",
+            "gold": 3,
+            "reply": "4"
+          }
+        ],
+        "door_path": [
+          {
+            "id": "fp00002_q0",
+            "image": "images/fp00002.png",
+            "question": "Starting outside the home, what is the minimum number of doors you must pass through to reach the Living Room? Count the main entrance.",
+            "gold": 1,
+            "reply": "2"
+          },
+          {
+            "id": "fp00006_q1",
+            "image": "images/fp00006.png",
+            "question": "Starting outside the home, what is the minimum number of doors you must pass through to reach the Kitchen? Count the main entrance.",
+            "gold": 1,
+            "reply": "2"
+          }
+        ],
+        "direction": [
+          {
+            "id": "fp00002_q1",
+            "image": "images/fp00002.png",
+            "question": "Using the north arrow, in which compass direction is the Kitchen from the Bedroom? Answer with one of N, NE, E, SE, S, SW, W, NW.",
+            "gold": "S",
+            "reply": "N"
+          },
+          {
+            "id": "fp00003_q0",
+            "image": "images/fp00003.png",
+            "question": "Using the north arrow, in which compass direction is the Bathroom 1 from the Bedroom 1? Answer with one of N, NE, E, SE, S, SW, W, NW.",
+            "gold": "SE",
+            "reply": "N"
+          }
+        ],
+        "doors_of_room": [
+          {
+            "id": "fp00005_q2",
+            "image": "images/fp00005.png",
+            "question": "How many doors open into the Living Room? Count every door in its walls, including any door to the outside.",
+            "gold": 3,
+            "reply": "2"
+          },
+          {
+            "id": "fp00007_q0",
+            "image": "images/fp00007.png",
+            "question": "How many doors open into the Study? Count every door in its walls, including any door to the outside.",
+            "gold": 1,
+            "reply": "2"
+          }
+        ]
+      }
+    }
+  },
+  "image_minus_blind": {
+    "gemini-gemini-3.5-flash-lite": {
+      "area_audit": 0.6,
+      "connected_rooms": 0.0,
+      "direction": 0.4,
+      "door_path": 0.0,
+      "doors_of_room": -1.0,
+      "entrance_room": 1.0,
+      "extreme_room": 0.6667,
+      "room_area": 0.6,
+      "room_count": 0.6667,
+      "total_doors": 0.3333
+    }
+  }
+}

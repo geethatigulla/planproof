@@ -1,0 +1,71 @@
+{
+  "kind": "metamorphic",
+  "config": {
+    "transforms": [
+      "rot90",
+      "rot180",
+      "rot270"
+    ],
+    "images": null,
+    "questions": null,
+    "from_run": "samples/run",
+    "sample": null,
+    "north_up": true,
+    "families": [
+      "direction"
+    ]
+  },
+  "counts": {
+    "base_questions": 8,
+    "tasks": 38,
+    "images": 38,
+    "with_answer_key": 8
+  },
+  "transforms": {
+    "rot90": "whole sheet turned 90 deg anticlockwise (north arrow turns too)",
+    "rot180": "whole sheet turned upside down",
+    "rot270": "whole sheet turned 90 deg clockwise",
+    "north_up": "sheet turned so the north arrow points up"
+  },
+  "tasks_sha256": "f5485a797b4f0078f55068d739950b22c48d15a757067294cead0e8df7724972",
+  "image_sha256": {
+    "images/fp00002_b943a6__orig.png": "ecb8f60606dcc02084c6cd94248c1711ed8d41e91d58f500437f91b7ad5a6bd2",
+    "images/fp00002_b943a6__rot90.png": "af4450ff5ef587d72a235d0cbc46094615a25a27de2f73320554f5abdbc20114",
+    "images/fp00002_b943a6__rot180.png": "524b2558a8bcd581428e27ad1e2cf639749eea2434e52f2a203d5202bac9e179",
+    "images/fp00002_b943a6__rot270.png": "58412388a09ba72b28f2db100fab0166c3f43533b7df257546b477f0cff7e363",
+    "images/fp00002_b943a6__north_up.png": "af4450ff5ef587d72a235d0cbc46094615a25a27de2f73320554f5abdbc20114",
+    "images/fp00003_34eb7f__orig.png": "8c5a9cfc69138033709a1bc4e2b4ffd792614986358000606300101450e8d223",
+    "images/fp00003_34eb7f__rot90.png": "33080ab170a675be06319fc2261b86bb32a0412d0db2dad37977fafafe4aa932",
+    "images/fp00003_34eb7f__rot180.png": "fec607ddea769fb72f34f69470a18b3a5dd4ce8af5b25e2a4b0742e677b17677",
+    "images/fp00003_34eb7f__rot270.png": "9ffe158aa14ba854388dc1cd5548da9af06fff4c8fa7707aeb984ed56f92a7aa",
+    "images/fp00003_34eb7f__north_up.png": "33080ab170a675be06319fc2261b86bb32a0412d0db2dad37977fafafe4aa932",
+    "images/fp00006_3a0942__orig.png": "dbe67c8cce33f455cf28cb14438e8e89369e09e98a5189f6051c09e191b6ce6f",
+    "images/fp00006_3a0942__rot90.png": "fd9aa6da5b57aed30a898fd584147b2350c71bc5dfc766bdf10e0b8c5a0aae41",
+    "images/fp00006_3a0942__rot180.png": "0a3d20db090ade03c08db957cf7964fd586938ad934247b3791c217bd8d65466",
+    "images/fp00006_3a0942__rot270.png": "3d1d94c76decbd37a0855ca99cd88076899c9103b00f0193e1b3df1a926524ca",
+    "images/fp00006_3a0942__north_up.png": "fd9aa6da5b57aed30a898fd584147b2350c71bc5dfc766bdf10e0b8c5a0aae41",
+    "images/fp00008_d6b408__orig.png": "d1d6aa3f90caef024c80424ebbe4c8cc93470404170fed683ea386bbdb40dcd6",
+    "images/fp00008_d6b408__rot90.png": "2f9007df0750e1bc367ff7f35200d636a8252111ad8460466487eeb68fc31310",
+    "images/fp00008_d6b408__rot180.png": "3b60a9133080b008952962825c1e36b5e5ad9b1101e96c6ba3a55bed70e70133",
+    "images/fp00008_d6b408__rot270.png": "e3fc4d469af6fd952eee24f2e35d42e9f64599281b93476d9d4431010ce4f233",
+    "images/fp00008_d6b408__north_up.png": "e3fc4d469af6fd952eee24f2e35d42e9f64599281b93476d9d4431010ce4f233",
+    "images/fp00011_a73d5d__orig.png": "16706441c9a8462a4a3ce668383e8fd4c3562260b1e01c08b2744ab91b2fea60",
+    "images/fp00011_a73d5d__rot90.png": "14a9e877dac2dde5cdc3be95cc131b7bae27a2180ac83e6e2e1f08622429bddb",
+    "images/fp00011_a73d5d__rot180.png": "10436d4b4a2409addf6398c93a1f4131192e94eb4dae96aa0259e18651eb7a72",
+    "images/fp00011_a73d5d__rot270.png": "23bcf5c4742b9aa7e75409ddb43195c0dab1293e7b747b98604f2ba99c7078da",
+    "images/fp00011_a73d5d__north_up.png": "10436d4b4a2409addf6398c93a1f4131192e94eb4dae96aa0259e18651eb7a72",
+    "images/fp00014_ba34e6__orig.png": "6280cc804bdb5e838700898ebe666949dfdabdf77e4cf78cc05e04f7c841b70f",
+    "images/fp00014_ba34e6__rot90.png": "6b675b6253e37607fc58ccce0096bee8ac54ccf20c3fac7161193374dc9217eb",
+    "images/fp00014_ba34e6__rot180.png": "6a6711ee30caa0cbf2c4d5dd515d3ebb1e1dbca9b1fb047b02b87dcae989e504",
+    "images/fp00014_ba34e6__rot270.png": "8162572b5760eaabb7a73048e83385846818e92646167beed4207bcc2aba0580",
+    "images/fp00014_ba34e6__north_up.png": "8162572b5760eaabb7a73048e83385846818e92646167beed4207bcc2aba0580",
+    "images/fp00016_8acc63__orig.png": "c579203ee8ea59f4b4a8b229e6b13f5d4f9742403e0c88117e1325b2a3690bd0",
+    "images/fp00016_8acc63__rot90.png": "94c3607b4b8f65e8c67cc407ea9ef9bbea5816a48bc9d250254a96e7a4e05810",
+    "images/fp00016_8acc63__rot180.png": "1309781c0390730a8e5bfa8863d5d10dc78de3d739ffdc486c7d00661558a509",
+    "images/fp00016_8acc63__rot270.png": "9caf00b54b4b57dfb9743af6333ed888b4d5e4fc8bd7a169fcaea9aa477c37bc",
+    "images/fp00019_996928__orig.png": "eb6e18b3126efc095c02a515460f39b762103a46404c3b990c40f1fed8ce6e3e",
+    "images/fp00019_996928__rot90.png": "ead3c55f5f5d58ebe5761b72196722d50113d3b3e3ba8db1090bfeb4bdc334b3",
+    "images/fp00019_996928__rot180.png": "29013a86d7c94a17c5dedf1548a171a11bdca3dcafc7961687b894478328b482",
+    "images/fp00019_996928__rot270.png": "010990ee14c334214d8104defe72e3507b0452377c04e2d64650e782b9ad10e0"
+  }
+}

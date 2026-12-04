@@ -1,0 +1,8 @@
+out/
+private/
+innodata-hackathon-research.md
+**/__pycache__/
+.pytest_cache/
+.git/
+.claude/
+.env

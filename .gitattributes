@@ -1,0 +1,4 @@
+# identical bytes on every OS, so hashes in manifests match
+* text=auto eol=lf
+*.png binary
+*.jpg binary

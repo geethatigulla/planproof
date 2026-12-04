@@ -1,0 +1,36 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements-dev.txt
+      - run: pytest -q
+      - name: offline demo
+        run: python -m planproof demo --n 10 --out out/ci
+      - name: committed samples still verify
+        run: python -m planproof verify --out samples/run
+
+  docker:
+    # judges run submissions in Docker: build the image and run the offline demo inside it
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t planproof .
+      - name: offline demo inside the container
+        run: |
+          mkdir -p out
+          docker run --rm -v "$PWD/out:/app/out" planproof
+          test -f out/demo/dashboard.html
+      - name: tests and repeatability inside the container
+        run: |
+          docker run --rm planproof python -m pytest -q
+          docker run --rm planproof python -m planproof verify --out samples/run

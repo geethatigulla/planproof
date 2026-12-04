@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+
+# generated outputs (curated copies live in samples/)
+out/
+
+# secrets and local tooling
+.env
+.claude/
+
+# private notes: competitor research and strategy, never published
+innodata-hackathon-research.md
+private/
+
+# submission media (video, deck exports), uploaded separately
+submission/
+deck/

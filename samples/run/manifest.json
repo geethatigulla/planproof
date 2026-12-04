@@ -1,0 +1,77 @@
+{
+  "planproof_version": "0.2.0",
+  "config": {
+    "n_plans": 20,
+    "seed": 7,
+    "q_per_plan": 4,
+    "twin_rate": 0.25,
+    "fixed": {}
+  },
+  "counts": {
+    "plans_accepted": 20,
+    "images": 24,
+    "tasks": 86,
+    "by_family": {
+      "doors_of_room": 8,
+      "room_count": 9,
+      "area_audit": 11,
+      "extreme_room": 8,
+      "entrance_room": 8,
+      "room_area": 8,
+      "connected_rooms": 8,
+      "total_doors": 9,
+      "door_path": 9,
+      "direction": 8
+    },
+    "by_tier": {
+      "medium": 34,
+      "easy": 25,
+      "hard": 27
+    },
+    "by_skill": {
+      "counting": 26,
+      "audit": 11,
+      "comparison": 8,
+      "reading": 8,
+      "measurement": 8,
+      "topology": 17,
+      "spatial": 8
+    }
+  },
+  "funnel": {
+    "accepted_plans": 20,
+    "candidates": 32,
+    "q_ambiguous:extreme_room": 5,
+    "reject:bad_aspect": 11,
+    "reject:unreachable_room": 1,
+    "tasks": 86,
+    "twin_pairs": 4
+  },
+  "tasks_sha256": "2453878e28f61f339b91aa137ad51dc01939956822369f76f901048624b89b1f",
+  "image_sha256": {
+    "fp00000": "aacf2e7ac898fae2972acc11354c4df7a5c0cd7e12ef61c94ea74d0ed5a56e68",
+    "fp00001": "2c36a602bf222222610c7b60b166bddd118b8bd653cb4f735e450fe333837bba",
+    "fp00001_t": "90c50f80ddde2565db9b5219c1b22ccc85ad0ca0a920aefb69b80cc1b4dca38f",
+    "fp00002": "ecb8f60606dcc02084c6cd94248c1711ed8d41e91d58f500437f91b7ad5a6bd2",
+    "fp00003": "8c5a9cfc69138033709a1bc4e2b4ffd792614986358000606300101450e8d223",
+    "fp00004": "c5f55ec7aa428900eca4b238b9c324f89c464587ce61850cce8742d14afa0c25",
+    "fp00005": "643794b65e003eece6a768295ae549c37e52fcff34ddfb10842115242b9889be",
+    "fp00006": "dbe67c8cce33f455cf28cb14438e8e89369e09e98a5189f6051c09e191b6ce6f",
+    "fp00007": "117ea4a786a0f4e4c27461ae5d8c9ccd9d104a4364909f8d072c86a8ceb7ff2d",
+    "fp00008": "d1d6aa3f90caef024c80424ebbe4c8cc93470404170fed683ea386bbdb40dcd6",
+    "fp00009": "65f70c96370d2ba200ad6e872e83383aaa98d5c321c0cd15d5cf927e41e7b669",
+    "fp00010": "fbfd5177dc73689674263461be498b80229f4387c0fcb6ff0c5de2de7d8bae7a",
+    "fp00011": "16706441c9a8462a4a3ce668383e8fd4c3562260b1e01c08b2744ab91b2fea60",
+    "fp00011_t": "ae0e026ea9f40f2bd8d9ddff8444ef8b7b78ca77dda2c2d390e5a421c04c3a39",
+    "fp00012": "715bab08c3106ead9c1e391206286095c84e16cff7f2864572c63a6285e8182d",
+    "fp00013": "b83d3cfaf7f4dbea79e83d347e100341e7ce8a3a104fbe41512d7f335a904873",
+    "fp00014": "6280cc804bdb5e838700898ebe666949dfdabdf77e4cf78cc05e04f7c841b70f",
+    "fp00015": "5ce10394a0651a724921854a0067c1b8dbbd3af6fe5c7fd961ce50494a39d8e4",
+    "fp00016": "c579203ee8ea59f4b4a8b229e6b13f5d4f9742403e0c88117e1325b2a3690bd0",
+    "fp00017": "ff4b3324f63efe90ea52fdee9b3867c680da3386370c47d951ae997a62d4b31b",
+    "fp00018": "33e144fa091fbb509142bcfd6cb9aee23becd3dd89b118fddf9953b072b60398",
+    "fp00018_t": "fc7bf6f869122c34f7a93ff95aad0d205b457b58affe595c37366f6f1fbc267d",
+    "fp00019": "eb6e18b3126efc095c02a515460f39b762103a46404c3b990c40f1fed8ce6e3e",
+    "fp00019_t": "9cc0dce3b16ded7a7497c36cb94f21fdbd23073d869ff7587dce6dfd8986db6f"
+  }
+}

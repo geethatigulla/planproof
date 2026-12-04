@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "planproof"
+version = "0.2.0"
+description = "Verified floor plan questions for vision AI, plus a label-free check that proves a model wrong on unlabelled images."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0",
+    "pillow>=11",
+    "scipy>=1.13",
+    "requests>=2.31",
+    "redlite>=0.4.3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+planproof = "planproof.cli:main"
+
+[tool.setuptools]
+packages = ["planproof"]
+
+[tool.setuptools.package-data]
+planproof = ["static/*.html"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"
