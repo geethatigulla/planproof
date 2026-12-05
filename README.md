@@ -93,13 +93,6 @@ Method and results: [docs/LABEL_FREE.md](docs/LABEL_FREE.md).
 | [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) | setup, repository layout, samples |
 | [docs/diagrams/](docs/diagrams/) | the diagrams as editable `.excalidraw` files and SVG |
 
-## Limits
-
-- Synthetic, rectilinear plans; the label-free check is how PlanProof reaches real ones.
-- No OCR: swapped room labels aren't caught.
-- One model family, a few hundred questions per run.
-- Agreement across copies isn't proof of a right answer; the answer-keyed sets cover that.
-
 ## License
 
 MIT. See [LICENSE](LICENSE).
