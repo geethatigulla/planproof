@@ -1,0 +1,405 @@
+{
+  "models": {
+    "gemini-gemini-3.5-flash-lite": {
+      "overall": {
+        "n": 8,
+        "acc": 0.125,
+        "score": 0.125
+      },
+      "blind": false,
+      "consistency": {
+        "groups": 8,
+        "judged": 8,
+        "unparsed": 0,
+        "provably_wrong": 8,
+        "flip_rate_by_transform": {
+          "north_up": {
+            "n": 6,
+            "flipped": 6
+          },
+          "rot180": {
+            "n": 8,
+            "flipped": 8
+          },
+          "rot270": {
+            "n": 8,
+            "flipped": 8
+          },
+          "rot90": {
+            "n": 8,
+            "flipped": 8
+          }
+        },
+        "by_family": {
+          "direction": {
+            "n": 8,
+            "provably_wrong": 8
+          }
+        },
+        "validation": {
+          "groups_with_key": 8,
+          "groups_with_a_real_error": 8,
+          "caught_without_key": 8,
+          "false_alarms": 0,
+          "accuracy_by_transform": {
+            "orig": {
+              "n": 8,
+              "right": 1
+            },
+            "north_up": {
+              "n": 6,
+              "right": 4
+            },
+            "rot180": {
+              "n": 8,
+              "right": 1
+            },
+            "rot270": {
+              "n": 8,
+              "right": 2
+            },
+            "rot90": {
+              "n": 8,
+              "right": 2
+            }
+          }
+        },
+        "north_up_test": {
+          "n": 6,
+          "right_as_drawn": 0,
+          "right_after_turning_north_up": 4
+        },
+        "turn_away_test": {
+          "n": 2,
+          "right_north_up": 1,
+          "right_after_turning_90": 0
+        }
+      },
+      "consistency_rows": [
+        {
+          "group": "fp00002_q1",
+          "family": "direction",
+          "answers": {
+            "orig": "W",
+            "rot90": "S",
+            "rot180": "E",
+            "rot270": "N",
+            "north_up": "S"
+          },
+          "flips": [
+            "rot90",
+            "rot180",
+            "rot270",
+            "north_up"
+          ],
+          "status": "provably_wrong",
+          "compass_rot": 90,
+          "right": {
+            "orig": false,
+            "rot90": true,
+            "rot180": false,
+            "rot270": false,
+            "north_up": true
+          }
+        },
+        {
+          "group": "fp00003_q0",
+          "family": "direction",
+          "answers": {
+            "orig": "SW",
+            "rot90": "SE",
+            "rot180": "NE",
+            "rot270": "NW",
+            "north_up": "SE"
+          },
+          "flips": [
+            "rot90",
+            "rot180",
+            "rot270",
+            "north_up"
+          ],
+          "status": "provably_wrong",
+          "compass_rot": 90,
+          "right": {
+            "orig": false,
+            "rot90": true,
+            "rot180": false,
+            "rot270": false,
+            "north_up": true
+          }
+        },
+        {
+          "group": "fp00006_q2",
+          "family": "direction",
+          "answers": {
+            "orig": "W",
+            "rot90": "SW",
+            "rot180": "SE",
+            "rot270": "NW",
+            "north_up": "SW"
+          },
+          "flips": [
+            "rot90",
+            "rot180",
+            "rot270",
+            "north_up"
+          ],
+          "status": "provably_wrong",
+          "compass_rot": 90,
+          "right": {
+            "orig": false,
+            "rot90": false,
+            "rot180": false,
+            "rot270": false,
+            "north_up": false
+          }
+        },
+        {
+          "group": "fp00008_q2",
+          "family": "direction",
+          "answers": {
+            "orig": "W",
+            "rot90": "S",
+            "rot180": "E",
+            "rot270": "N",
+            "north_up": "N"
+          },
+          "flips": [
+            "rot90",
+            "rot180",
+            "rot270",
+            "north_up"
+          ],
+          "status": "provably_wrong",
+          "compass_rot": 270,
+          "right": {
+            "orig": false,
+            "rot90": false,
+            "rot180": false,
+            "rot270": true,
+            "north_up": true
+          }
+        },
+        {
+          "group": "fp00011_q2",
+          "family": "direction",
+          "answers": {
+            "orig": "NW",
+            "rot90": "SW",
+            "rot180": "S",
+            "rot270": "NE",
+            "north_up": "SW"
+          },
+          "flips": [
+            "rot90",
+            "rot180",
+            "rot270",
+            "north_up"
+          ],
+          "status": "provably_wrong",
+          "compass_rot": 180,
+          "right": {
+            "orig": false,
+            "rot90": false,
+            "rot180": true,
+            "rot270": false,
+            "north_up": false
+          }
+        },
+        {
+          "group": "fp00014_q0",
+          "family": "direction",
+          "answers": {
+            "orig": "NE",
+            "rot90": "NW",
+            "rot180": "SW",
+            "rot270": "SE",
+            "north_up": "SE"
+          },
+          "flips": [
+            "rot90",
+            "rot180",
+            "rot270",
+            "north_up"
+          ],
+          "status": "provably_wrong",
+          "compass_rot": 270,
+          "right": {
+            "orig": false,
+            "rot90": false,
+            "rot180": false,
+            "rot270": true,
+            "north_up": true
+          }
+        },
+        {
+          "group": "fp00016_q0",
+          "family": "direction",
+          "answers": {
+            "orig": "E",
+            "rot90": "N",
+            "rot180": "W",
+            "rot270": "S"
+          },
+          "flips": [
+            "rot90",
+            "rot180",
+            "rot270"
+          ],
+          "status": "provably_wrong",
+          "compass_rot": 0,
+          "right": {
+            "orig": true,
+            "rot90": false,
+            "rot180": false,
+            "rot270": false
+          }
+        },
+        {
+          "group": "fp00019_q0",
+          "family": "direction",
+          "answers": {
+            "orig": "S",
+            "rot90": "NE",
+            "rot180": "NE",
+            "rot270": "W"
+          },
+          "flips": [
+            "rot90",
+            "rot180",
+            "rot270"
+          ],
+          "status": "provably_wrong",
+          "compass_rot": 0,
+          "right": {
+            "orig": false,
+            "rot90": false,
+            "rot180": false,
+            "rot270": false
+          }
+        }
+      ],
+      "by_family": {
+        "direction": {
+          "n": 8,
+          "acc": 0.125,
+          "score": 0.125
+        }
+      },
+      "by_skill": {
+        "spatial": {
+          "n": 8,
+          "acc": 0.125,
+          "score": 0.125
+        }
+      },
+      "by_tier": {
+        "hard": {
+          "n": 7,
+          "acc": 0.1429,
+          "score": 0.1429
+        },
+        "medium": {
+          "n": 1,
+          "acc": 0.0,
+          "score": 0.0
+        }
+      },
+      "curves": {
+        "n_rooms": {
+          "3-4": {
+            "n": 1,
+            "acc": 0.0,
+            "score": 0.0
+          },
+          "5-6": {
+            "n": 1,
+            "acc": 0.0,
+            "score": 0.0
+          },
+          "7-8": {
+            "n": 3,
+            "acc": 0.3333,
+            "score": 0.3333
+          },
+          "9-10": {
+            "n": 3,
+            "acc": 0.0,
+            "score": 0.0
+          }
+        },
+        "degrade": {
+          "0": {
+            "n": 3,
+            "acc": 0.0,
+            "score": 0.0
+          },
+          "1": {
+            "n": 1,
+            "acc": 1.0,
+            "score": 1.0
+          },
+          "2": {
+            "n": 2,
+            "acc": 0.0,
+            "score": 0.0
+          },
+          "3": {
+            "n": 2,
+            "acc": 0.0,
+            "score": 0.0
+          }
+        },
+        "show_dims (area tasks)": {},
+        "compass_rot (direction tasks)": {
+          "0": {
+            "n": 2,
+            "acc": 0.5,
+            "score": 0.5
+          },
+          "180": {
+            "n": 1,
+            "acc": 0.0,
+            "score": 0.0
+          },
+          "270": {
+            "n": 2,
+            "acc": 0.0,
+            "score": 0.0
+          },
+          "90": {
+            "n": 3,
+            "acc": 0.0,
+            "score": 0.0
+          }
+        },
+        "abbrev": {
+          "False": {
+            "n": 8,
+            "acc": 0.125,
+            "score": 0.125
+          }
+        }
+      },
+      "failure_examples": {
+        "direction": [
+          {
+            "id": "fp00002_q1__orig",
+            "image": "images/fp00002_b943a6__orig.png",
+            "question": "Using the north arrow, in which compass direction is the Kitchen from the Bedroom? Answer with one of N, NE, E, SE, S, SW, W, NW.",
+            "gold": "S",
+            "reply": "W"
+          },
+          {
+            "id": "fp00003_q0__orig",
+            "image": "images/fp00003_34eb7f__orig.png",
+            "question": "Using the north arrow, in which compass direction is the Bathroom 1 from the Bedroom 1? Answer with one of N, NE, E, SE, S, SW, W, NW.",
+            "gold": "SE",
+            "reply": "SW"
+          }
+        ]
+      }
+    }
+  },
+  "image_minus_blind": {}
+}

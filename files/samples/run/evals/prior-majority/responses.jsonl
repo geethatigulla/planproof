@@ -1,0 +1,86 @@
+{"id": "fp00000_q0", "reply": "2", "error": null, "latency_s": 0.0, "parsed": 2, "correct": true, "score": 1.0}
+{"id": "fp00000_q1", "reply": "4", "error": null, "latency_s": 0.0, "parsed": 4, "correct": false, "score": 0.0}
+{"id": "fp00000_q2", "reply": "no", "error": null, "latency_s": 0.0, "parsed": "no", "correct": false, "score": 0.0}
+{"id": "fp00000_q3", "reply": "Bedroom", "error": null, "latency_s": 0.0, "parsed": null, "correct": false, "score": 0.0}
+{"id": "fp00001_q0", "reply": "Living Room", "error": null, "latency_s": 0.0, "parsed": "Living Room", "correct": false, "score": 0.0}
+{"id": "fp00001_q1", "reply": "12.0", "error": null, "latency_s": 0.0, "parsed": 12.0, "correct": false, "score": 0.0, "rel_error": 0.6}
+{"id": "fp00001_q2", "reply": "Living Room", "error": null, "latency_s": 0.0, "parsed": ["Living Room"], "correct": false, "score": 0.0}
+{"id": "fp00001_q3", "reply": "4", "error": null, "latency_s": 0.0, "parsed": 4, "correct": false, "score": 0.0}
+{"id": "fp00001_p0", "reply": "no", "error": null, "latency_s": 0.0, "parsed": "no", "correct": true, "score": 1.0}
+{"id": "fp00001_t_p1", "reply": "no", "error": null, "latency_s": 0.0, "parsed": "no", "correct": false, "score": 0.0}
+{"id": "fp00002_q0", "reply": "2", "error": null, "latency_s": 0.0, "parsed": 2, "correct": false, "score": 0.0}
+{"id": "fp00002_q1", "reply": "N", "error": null, "latency_s": 0.0, "parsed": "N", "correct": false, "score": 0.0}
+{"id": "fp00002_q2", "reply": "4", "error": null, "latency_s": 0.0, "parsed": 4, "correct": false, "score": 0.0}
+{"id": "fp00002_q3", "reply": "2", "error": null, "latency_s": 0.0, "parsed": 2, "correct": true, "score": 1.0}
+{"id": "fp00003_q0", "reply": "N", "error": null, "latency_s": 0.0, "parsed": "N", "correct": false, "score": 0.0}
+{"id": "fp00003_q1", "reply": "2", "error": null, "latency_s": 0.0, "parsed": 2, "correct": true, "score": 1.0}
+{"id": "fp00003_q2", "reply": "4", "error": null, "latency_s": 0.0, "parsed": 4, "correct": false, "score": 0.0}
+{"id": "fp00003_q3", "reply": "Living Room", "error": null, "latency_s": 0.0, "parsed": ["Living Room"], "correct": true, "score": 1.0}
+{"id": "fp00004_q0", "reply": "Bedroom", "error": null, "latency_s": 0.0, "parsed": "Bedroom", "correct": false, "score": 0.0}
+{"id": "fp00004_q1", "reply": "12.0", "error": null, "latency_s": 0.0, "parsed": 12.0, "correct": false, "score": 0.0, "rel_error": 0.5897}
+{"id": "fp00004_q2", "reply": "Living Room", "error": null, "latency_s": 0.0, "parsed": "Living Room", "correct": false, "score": 0.0}
+{"id": "fp00004_q3", "reply": "Living Room", "error": null, "latency_s": 0.0, "parsed": ["Living Room"], "correct": false, "score": 0.6667}
+{"id": "fp00005_q0", "reply": "12.0", "error": null, "latency_s": 0.0, "parsed": 12.0, "correct": false, "score": 0.0, "rel_error": 0.6643}
+{"id": "fp00005_q1", "reply": "4", "error": null, "latency_s": 0.0, "parsed": 4, "correct": false, "score": 0.0}
+{"id": "fp00005_q2", "reply": "2", "error": null, "latency_s": 0.0, "parsed": 2, "correct": false, "score": 0.0}
+{"id": "fp00005_q3", "reply": "Living Room", "error": null, "latency_s": 0.0, "parsed": "Living Room", "correct": true, "score": 1.0}
+{"id": "fp00006_q0", "reply": "4", "error": null, "latency_s": 0.0, "parsed": 4, "correct": false, "score": 0.0}
+{"id": "fp00006_q1", "reply": "2", "error": null, "latency_s": 0.0, "parsed": 2, "correct": false, "score": 0.0}
+{"id": "fp00006_q2", "reply": "N", "error": null, "latency_s": 0.0, "parsed": "N", "correct": false, "score": 0.0}
+{"id": "fp00006_q3", "reply": "no", "error": null, "latency_s": 0.0, "parsed": "no", "correct": true, "score": 1.0}
+{"id": "fp00007_q0", "reply": "2", "error": null, "latency_s": 0.0, "parsed": 2, "correct": false, "score": 0.0}
+{"id": "fp00007_q1", "reply": "2", "error": null, "latency_s": 0.0, "parsed": 2, "correct": false, "score": 0.0}
+{"id": "fp00007_q2", "reply": "12.0", "error": null, "latency_s": 0.0, "parsed": 12.0, "correct": false, "score": 0.0, "rel_error": 0.2381}
+{"id": "fp00007_q3", "reply": "4", "error": null, "latency_s": 0.0, "parsed": 4, "correct": false, "score": 0.0}
+{"id": "fp00008_q0", "reply": "Bedroom", "error": null, "latency_s": 0.0, "parsed": null, "correct": false, "score": 0.0}
+{"id": "fp00008_q1", "reply": "Living Room", "error": null, "latency_s": 0.0, "parsed": "Living Room", "correct": false, "score": 0.0}
+{"id": "fp00008_q2", "reply": "N", "error": null, "latency_s": 0.0, "parsed": "N", "correct": true, "score": 1.0}
+{"id": "fp00008_q3", "reply": "Living Room", "error": null, "latency_s": 0.0, "parsed": ["Living Room"], "correct": false, "score": 0.6667}
+{"id": "fp00009_q0", "reply": "Bedroom", "error": null, "latency_s": 0.0, "parsed": null, "correct": false, "score": 0.0}
+{"id": "fp00009_q1", "reply": "4", "error": null, "latency_s": 0.0, "parsed": 4, "correct": false, "score": 0.0}
+{"id": "fp00009_q2", "reply": "2", "error": null, "latency_s": 0.0, "parsed": 2, "correct": false, "score": 0.0}
+{"id": "fp00009_q3", "reply": "12.0", "error": null, "latency_s": 0.0, "parsed": 12.0, "correct": false, "score": 0.0, "rel_error": 0.1111}
+{"id": "fp00010_q0", "reply": "Living Room", "error": null, "latency_s": 0.0, "parsed": "Living Room", "correct": false, "score": 0.0}
+{"id": "fp00010_q1", "reply": "2", "error": null, "latency_s": 0.0, "parsed": 2, "correct": false, "score": 0.0}
+{"id": "fp00010_q2", "reply": "4", "error": null, "latency_s": 0.0, "parsed": 4, "correct": false, "score": 0.0}
+{"id": "fp00010_q3", "reply": "4", "error": null, "latency_s": 0.0, "parsed": 4, "correct": false, "score": 0.0}
+{"id": "fp00011_q0", "reply": "Living Room", "error": null, "latency_s": 0.0, "parsed": ["Living Room"], "correct": false, "score": 0.0}
+{"id": "fp00011_q1", "reply": "no", "error": null, "latency_s": 0.0, "parsed": "no", "correct": true, "score": 1.0}
+{"id": "fp00011_q2", "reply": "N", "error": null, "latency_s": 0.0, "parsed": "N", "correct": false, "score": 0.0}
+{"id": "fp00011_q3", "reply": "Bedroom", "error": null, "latency_s": 0.0, "parsed": null, "correct": false, "score": 0.0}
+{"id": "fp00011_t_p1", "reply": "no", "error": null, "latency_s": 0.0, "parsed": "no", "correct": false, "score": 0.0}
+{"id": "fp00012_q0", "reply": "Living Room", "error": null, "latency_s": 0.0, "parsed": ["Living Room"], "correct": false, "score": 0.0}
+{"id": "fp00012_q1", "reply": "4", "error": null, "latency_s": 0.0, "parsed": 4, "correct": false, "score": 0.0}
+{"id": "fp00012_q2", "reply": "12.0", "error": null, "latency_s": 0.0, "parsed": 12.0, "correct": false, "score": 0.0, "rel_error": 0.2}
+{"id": "fp00012_q3", "reply": "4", "error": null, "latency_s": 0.0, "parsed": 4, "correct": false, "score": 0.0}
+{"id": "fp00013_q0", "reply": "2", "error": null, "latency_s": 0.0, "parsed": 2, "correct": false, "score": 0.0}
+{"id": "fp00013_q1", "reply": "Living Room", "error": null, "latency_s": 0.0, "parsed": "Living Room", "correct": true, "score": 1.0}
+{"id": "fp00013_q2", "reply": "2", "error": null, "latency_s": 0.0, "parsed": 2, "correct": true, "score": 1.0}
+{"id": "fp00013_q3", "reply": "Bedroom", "error": null, "latency_s": 0.0, "parsed": null, "correct": false, "score": 0.0}
+{"id": "fp00014_q0", "reply": "N", "error": null, "latency_s": 0.0, "parsed": "N", "correct": false, "score": 0.0}
+{"id": "fp00014_q1", "reply": "Living Room", "error": null, "latency_s": 0.0, "parsed": "Living Room", "correct": true, "score": 1.0}
+{"id": "fp00014_q2", "reply": "no", "error": null, "latency_s": 0.0, "parsed": "no", "correct": false, "score": 0.0}
+{"id": "fp00014_q3", "reply": "4", "error": null, "latency_s": 0.0, "parsed": 4, "correct": false, "score": 0.0}
+{"id": "fp00015_q0", "reply": "Bedroom", "error": null, "latency_s": 0.0, "parsed": null, "correct": false, "score": 0.0}
+{"id": "fp00015_q1", "reply": "12.0", "error": null, "latency_s": 0.0, "parsed": 12.0, "correct": false, "score": 0.0, "rel_error": 1.4}
+{"id": "fp00015_q2", "reply": "2", "error": null, "latency_s": 0.0, "parsed": 2, "correct": false, "score": 0.0}
+{"id": "fp00015_q3", "reply": "2", "error": null, "latency_s": 0.0, "parsed": 2, "correct": false, "score": 0.0}
+{"id": "fp00016_q0", "reply": "N", "error": null, "latency_s": 0.0, "parsed": "N", "correct": false, "score": 0.0}
+{"id": "fp00016_q1", "reply": "Living Room", "error": null, "latency_s": 0.0, "parsed": ["Living Room"], "correct": false, "score": 0.6667}
+{"id": "fp00016_q2", "reply": "4", "error": null, "latency_s": 0.0, "parsed": 4, "correct": false, "score": 0.0}
+{"id": "fp00016_q3", "reply": "Bedroom", "error": null, "latency_s": 0.0, "parsed": null, "correct": false, "score": 0.0}
+{"id": "fp00017_q0", "reply": "4", "error": null, "latency_s": 0.0, "parsed": 4, "correct": false, "score": 0.0}
+{"id": "fp00017_q1", "reply": "4", "error": null, "latency_s": 0.0, "parsed": 4, "correct": false, "score": 0.0}
+{"id": "fp00017_q2", "reply": "2", "error": null, "latency_s": 0.0, "parsed": 2, "correct": true, "score": 1.0}
+{"id": "fp00017_q3", "reply": "Living Room", "error": null, "latency_s": 0.0, "parsed": ["Living Room"], "correct": false, "score": 0.0}
+{"id": "fp00018_q0", "reply": "12.0", "error": null, "latency_s": 0.0, "parsed": 12.0, "correct": false, "score": 0.0, "rel_error": 0.6033}
+{"id": "fp00018_q1", "reply": "2", "error": null, "latency_s": 0.0, "parsed": 2, "correct": false, "score": 0.0}
+{"id": "fp00018_q2", "reply": "no", "error": null, "latency_s": 0.0, "parsed": "no", "correct": true, "score": 1.0}
+{"id": "fp00018_q3", "reply": "Living Room", "error": null, "latency_s": 0.0, "parsed": "Living Room", "correct": false, "score": 0.0}
+{"id": "fp00018_t_p1", "reply": "no", "error": null, "latency_s": 0.0, "parsed": "no", "correct": false, "score": 0.0}
+{"id": "fp00019_q0", "reply": "N", "error": null, "latency_s": 0.0, "parsed": "N", "correct": false, "score": 0.0}
+{"id": "fp00019_q1", "reply": "4", "error": null, "latency_s": 0.0, "parsed": 4, "correct": false, "score": 0.0}
+{"id": "fp00019_q2", "reply": "4", "error": null, "latency_s": 0.0, "parsed": 4, "correct": false, "score": 0.0}
+{"id": "fp00019_q3", "reply": "2", "error": null, "latency_s": 0.0, "parsed": 2, "correct": false, "score": 0.0}
+{"id": "fp00019_p0", "reply": "no", "error": null, "latency_s": 0.0, "parsed": "no", "correct": false, "score": 0.0}
+{"id": "fp00019_t_p1", "reply": "no", "error": null, "latency_s": 0.0, "parsed": "no", "correct": true, "score": 1.0}

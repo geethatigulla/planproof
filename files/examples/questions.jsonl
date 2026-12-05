@@ -1,0 +1,4 @@
+{"key": "bedrooms", "question": "How many bedrooms are in this floor plan?", "answer_type": "int"}
+{"key": "kitchen_direction", "question": "Using the north arrow, in which compass direction is the kitchen from the centre of the home? Answer with one of N, NE, E, SE, S, SW, W, NW.", "answer_type": "direction"}
+{"key": "largest_room", "question": "Which room has the largest floor area? Reply with its name as written on the plan.", "answer_type": "choice"}
+{"key": "has_store", "question": "Is there a store room in this floor plan? Answer yes or no.", "answer_type": "yesno"}

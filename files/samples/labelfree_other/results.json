@@ -1,0 +1,712 @@
+{
+  "models": {
+    "gemini-gemini-3.5-flash-lite": {
+      "overall": {
+        "n": 18,
+        "acc": 0.5556,
+        "score": 0.6296
+      },
+      "blind": false,
+      "consistency": {
+        "groups": 18,
+        "judged": 17,
+        "unparsed": 1,
+        "provably_wrong": 9,
+        "flip_rate_by_transform": {
+          "jpeg": {
+            "n": 17,
+            "flipped": 4
+          },
+          "pad": {
+            "n": 17,
+            "flipped": 4
+          },
+          "rot90": {
+            "n": 17,
+            "flipped": 5
+          }
+        },
+        "by_family": {
+          "area_audit": {
+            "n": 2,
+            "provably_wrong": 1
+          },
+          "connected_rooms": {
+            "n": 1,
+            "provably_wrong": 1
+          },
+          "door_path": {
+            "n": 2,
+            "provably_wrong": 0
+          },
+          "doors_of_room": {
+            "n": 2,
+            "provably_wrong": 1
+          },
+          "entrance_room": {
+            "n": 2,
+            "provably_wrong": 0
+          },
+          "extreme_room": {
+            "n": 2,
+            "provably_wrong": 2
+          },
+          "room_area": {
+            "n": 2,
+            "provably_wrong": 1
+          },
+          "room_count": {
+            "n": 2,
+            "provably_wrong": 1
+          },
+          "total_doors": {
+            "n": 2,
+            "provably_wrong": 2
+          }
+        },
+        "validation": {
+          "groups_with_key": 17,
+          "groups_with_a_real_error": 10,
+          "caught_without_key": 9,
+          "false_alarms": 0,
+          "accuracy_by_transform": {
+            "orig": {
+              "n": 17,
+              "right": 10
+            },
+            "jpeg": {
+              "n": 17,
+              "right": 12
+            },
+            "pad": {
+              "n": 17,
+              "right": 10
+            },
+            "rot90": {
+              "n": 17,
+              "right": 10
+            }
+          }
+        }
+      },
+      "consistency_rows": [
+        {
+          "group": "fp00002_q0",
+          "family": "door_path",
+          "answers": {
+            "orig": 1,
+            "rot90": 1,
+            "pad": 1,
+            "jpeg": 1
+          },
+          "flips": [],
+          "status": "consistent",
+          "compass_rot": 90,
+          "right": {
+            "orig": true,
+            "rot90": true,
+            "pad": true,
+            "jpeg": true
+          }
+        },
+        {
+          "group": "fp00004_q2",
+          "family": "entrance_room",
+          "answers": {
+            "orig": "Kitchen",
+            "rot90": "Kitchen",
+            "pad": "Kitchen",
+            "jpeg": "Kitchen"
+          },
+          "flips": [],
+          "status": "consistent",
+          "compass_rot": 180,
+          "right": {
+            "orig": true,
+            "rot90": true,
+            "pad": true,
+            "jpeg": true
+          }
+        },
+        {
+          "group": "fp00005_q0",
+          "family": "room_area",
+          "answers": {
+            "orig": 37.4,
+            "rot90": 42.5,
+            "pad": 37.4,
+            "jpeg": 34.8
+          },
+          "flips": [
+            "rot90",
+            "jpeg"
+          ],
+          "status": "provably_wrong",
+          "compass_rot": 270,
+          "right": {
+            "orig": true,
+            "rot90": false,
+            "pad": true,
+            "jpeg": true
+          }
+        },
+        {
+          "group": "fp00005_q3",
+          "family": "entrance_room",
+          "answers": {
+            "orig": "Living Room",
+            "rot90": "Living Room",
+            "pad": "Living Room",
+            "jpeg": "Living Room"
+          },
+          "flips": [],
+          "status": "consistent",
+          "compass_rot": 270,
+          "right": {
+            "orig": true,
+            "rot90": true,
+            "pad": true,
+            "jpeg": true
+          }
+        },
+        {
+          "group": "fp00006_q0",
+          "family": "total_doors",
+          "answers": {
+            "orig": 12,
+            "rot90": 13,
+            "pad": 13,
+            "jpeg": 13
+          },
+          "flips": [
+            "rot90",
+            "pad",
+            "jpeg"
+          ],
+          "status": "provably_wrong",
+          "compass_rot": 90,
+          "right": {
+            "orig": false,
+            "rot90": false,
+            "pad": false,
+            "jpeg": false
+          }
+        },
+        {
+          "group": "fp00006_q3",
+          "family": "area_audit",
+          "answers": {
+            "orig": "no",
+            "rot90": "no",
+            "pad": "no",
+            "jpeg": "no"
+          },
+          "flips": [],
+          "status": "consistent",
+          "compass_rot": 90,
+          "right": {
+            "orig": true,
+            "rot90": true,
+            "pad": true,
+            "jpeg": true
+          }
+        },
+        {
+          "group": "fp00007_q1",
+          "family": "door_path",
+          "answers": {
+            "orig": 2,
+            "rot90": 2,
+            "pad": 2,
+            "jpeg": 2
+          },
+          "flips": [],
+          "status": "consistent",
+          "compass_rot": 0,
+          "right": {
+            "orig": false,
+            "rot90": false,
+            "pad": false,
+            "jpeg": false
+          }
+        },
+        {
+          "group": "fp00008_q3",
+          "family": "connected_rooms",
+          "answers": {
+            "orig": [
+              "Living Room"
+            ],
+            "rot90": [
+              "Living Room"
+            ],
+            "pad": [
+              "Living Room"
+            ],
+            "jpeg": [
+              "Kitchen",
+              "Living Room"
+            ]
+          },
+          "flips": [
+            "jpeg"
+          ],
+          "status": "provably_wrong",
+          "compass_rot": 270,
+          "right": {
+            "orig": false,
+            "rot90": false,
+            "pad": false,
+            "jpeg": true
+          }
+        },
+        {
+          "group": "fp00009_q1",
+          "family": "room_count",
+          "answers": {
+            "orig": 8,
+            "rot90": 8,
+            "pad": 8,
+            "jpeg": 8
+          },
+          "flips": [],
+          "status": "consistent",
+          "compass_rot": 270,
+          "right": {
+            "orig": true,
+            "rot90": true,
+            "pad": true,
+            "jpeg": true
+          }
+        },
+        {
+          "group": "fp00009_q2",
+          "family": "doors_of_room",
+          "answers": {
+            "orig": 1,
+            "rot90": 1,
+            "pad": 1,
+            "jpeg": 1
+          },
+          "flips": [],
+          "status": "consistent",
+          "compass_rot": 270,
+          "right": {
+            "orig": true,
+            "rot90": true,
+            "pad": true,
+            "jpeg": true
+          }
+        },
+        {
+          "group": "fp00011_q1",
+          "family": "area_audit",
+          "answers": {
+            "orig": "no",
+            "rot90": "no",
+            "pad": "yes",
+            "jpeg": "no"
+          },
+          "flips": [
+            "pad"
+          ],
+          "status": "provably_wrong",
+          "compass_rot": 180,
+          "right": {
+            "orig": true,
+            "rot90": true,
+            "pad": false,
+            "jpeg": true
+          }
+        },
+        {
+          "group": "fp00011_q3",
+          "family": "extreme_room",
+          "answers": {
+            "orig": "Living Room",
+            "rot90": "Bedroom 1",
+            "pad": "Living Room",
+            "jpeg": "Living Room"
+          },
+          "flips": [
+            "rot90"
+          ],
+          "status": "provably_wrong",
+          "compass_rot": 180,
+          "right": {
+            "orig": false,
+            "rot90": true,
+            "pad": false,
+            "jpeg": false
+          }
+        },
+        {
+          "group": "fp00012_q2",
+          "family": "room_area",
+          "answers": {
+            "orig": 10.0,
+            "rot90": 10.0,
+            "pad": 10.0,
+            "jpeg": 10.0
+          },
+          "flips": [],
+          "status": "consistent",
+          "compass_rot": 270,
+          "right": {
+            "orig": true,
+            "rot90": true,
+            "pad": true,
+            "jpeg": true
+          }
+        },
+        {
+          "group": "fp00014_q3",
+          "family": "total_doors",
+          "answers": {
+            "orig": 12,
+            "rot90": 12,
+            "pad": 11,
+            "jpeg": 12
+          },
+          "flips": [
+            "pad"
+          ],
+          "status": "provably_wrong",
+          "compass_rot": 270,
+          "right": {
+            "orig": false,
+            "rot90": false,
+            "pad": false,
+            "jpeg": false
+          }
+        },
+        {
+          "group": "fp00015_q0",
+          "family": "extreme_room",
+          "answers": {
+            "orig": "Dining",
+            "rot90": "Kitchen",
+            "pad": "Dining",
+            "jpeg": "Dining"
+          },
+          "flips": [
+            "rot90"
+          ],
+          "status": "provably_wrong",
+          "compass_rot": 180,
+          "right": {
+            "orig": true,
+            "rot90": false,
+            "pad": true,
+            "jpeg": true
+          }
+        },
+        {
+          "group": "fp00017_q1",
+          "family": "room_count",
+          "answers": {
+            "orig": 5,
+            "rot90": 6,
+            "pad": 5,
+            "jpeg": 6
+          },
+          "flips": [
+            "rot90",
+            "jpeg"
+          ],
+          "status": "provably_wrong",
+          "compass_rot": 0,
+          "right": {
+            "orig": false,
+            "rot90": true,
+            "pad": false,
+            "jpeg": true
+          }
+        },
+        {
+          "group": "fp00017_q3",
+          "status": "unparsed",
+          "family": "connected_rooms",
+          "answers": {
+            "orig": [
+              "Kitchen"
+            ],
+            "rot90": null,
+            "pad": [
+              "Kitchen"
+            ],
+            "jpeg": [
+              "Bedroom 2",
+              "Kitchen"
+            ]
+          }
+        },
+        {
+          "group": "fp00018_q1",
+          "family": "doors_of_room",
+          "answers": {
+            "orig": 2,
+            "rot90": 2,
+            "pad": 1,
+            "jpeg": 2
+          },
+          "flips": [
+            "pad"
+          ],
+          "status": "provably_wrong",
+          "compass_rot": 0,
+          "right": {
+            "orig": false,
+            "rot90": false,
+            "pad": true,
+            "jpeg": false
+          }
+        }
+      ],
+      "by_family": {
+        "area_audit": {
+          "n": 2,
+          "acc": 1.0,
+          "score": 1.0
+        },
+        "connected_rooms": {
+          "n": 2,
+          "acc": 0.0,
+          "score": 0.6667
+        },
+        "door_path": {
+          "n": 2,
+          "acc": 0.5,
+          "score": 0.5
+        },
+        "doors_of_room": {
+          "n": 2,
+          "acc": 0.5,
+          "score": 0.5
+        },
+        "entrance_room": {
+          "n": 2,
+          "acc": 1.0,
+          "score": 1.0
+        },
+        "extreme_room": {
+          "n": 2,
+          "acc": 0.5,
+          "score": 0.5
+        },
+        "room_area": {
+          "n": 2,
+          "acc": 1.0,
+          "score": 1.0
+        },
+        "room_count": {
+          "n": 2,
+          "acc": 0.5,
+          "score": 0.5
+        },
+        "total_doors": {
+          "n": 2,
+          "acc": 0.0,
+          "score": 0.0
+        }
+      },
+      "by_skill": {
+        "audit": {
+          "n": 2,
+          "acc": 1.0,
+          "score": 1.0
+        },
+        "comparison": {
+          "n": 2,
+          "acc": 0.5,
+          "score": 0.5
+        },
+        "counting": {
+          "n": 6,
+          "acc": 0.3333,
+          "score": 0.3333
+        },
+        "measurement": {
+          "n": 2,
+          "acc": 1.0,
+          "score": 1.0
+        },
+        "reading": {
+          "n": 2,
+          "acc": 1.0,
+          "score": 1.0
+        },
+        "topology": {
+          "n": 4,
+          "acc": 0.25,
+          "score": 0.5834
+        }
+      },
+      "by_tier": {
+        "easy": {
+          "n": 5,
+          "acc": 0.6,
+          "score": 0.7333
+        },
+        "hard": {
+          "n": 6,
+          "acc": 0.5,
+          "score": 0.5
+        },
+        "medium": {
+          "n": 7,
+          "acc": 0.5714,
+          "score": 0.6667
+        }
+      },
+      "curves": {
+        "n_rooms": {
+          "3-4": {
+            "n": 4,
+            "acc": 1.0,
+            "score": 1.0
+          },
+          "5-6": {
+            "n": 6,
+            "acc": 0.3333,
+            "score": 0.4445
+          },
+          "7-8": {
+            "n": 4,
+            "acc": 0.75,
+            "score": 0.9167
+          },
+          "9-10": {
+            "n": 4,
+            "acc": 0.25,
+            "score": 0.25
+          }
+        },
+        "degrade": {
+          "0": {
+            "n": 9,
+            "acc": 0.6667,
+            "score": 0.7407
+          },
+          "1": {
+            "n": 4,
+            "acc": 0.75,
+            "score": 0.75
+          },
+          "2": {
+            "n": 1,
+            "acc": 0.0,
+            "score": 0.6667
+          },
+          "3": {
+            "n": 4,
+            "acc": 0.25,
+            "score": 0.25
+          }
+        },
+        "show_dims (area tasks)": {
+          "False": {
+            "n": 4,
+            "acc": 0.75,
+            "score": 0.75
+          },
+          "True": {
+            "n": 2,
+            "acc": 1.0,
+            "score": 1.0
+          }
+        },
+        "compass_rot (direction tasks)": {},
+        "abbrev": {
+          "False": {
+            "n": 11,
+            "acc": 0.5455,
+            "score": 0.6061
+          },
+          "True": {
+            "n": 7,
+            "acc": 0.5714,
+            "score": 0.6667
+          }
+        }
+      },
+      "failure_examples": {
+        "total_doors": [
+          {
+            "id": "fp00006_q0__orig",
+            "image": "images/fp00006_3a0942__orig.png",
+            "question": "How many doors (door openings) are there in this floor plan in total, including the main entrance?",
+            "gold": 11,
+            "reply": "12"
+          },
+          {
+            "id": "fp00014_q3__orig",
+            "image": "images/fp00014_ba34e6__orig.png",
+            "question": "How many doors (door openings) are there in this floor plan in total, including the main entrance?",
+            "gold": 10,
+            "reply": "12"
+          }
+        ],
+        "door_path": [
+          {
+            "id": "fp00007_q1__orig",
+            "image": "images/fp00007_e110b1__orig.png",
+            "question": "Starting outside the home, what is the minimum number of doors you must pass through to reach the Bedroom 3? Count the main entrance.",
+            "gold": 4,
+            "reply": "To reach **Bedroom 3** from outside the home, counting the main entrance:\n\n1. **Main entrance** (entering the home into the Living Room or Study/Kitchen via the main hallway/openings)\n2. **Door from L"
+          }
+        ],
+        "connected_rooms": [
+          {
+            "id": "fp00008_q3__orig",
+            "image": "images/fp00008_d6b408__orig.png",
+            "question": "Which rooms can you walk into directly from the Bedroom 3 through a single door? List every such room (do not include 'outside').",
+            "gold": [
+              "Kitchen",
+              "Living Room"
+            ],
+            "reply": "Living Room"
+          },
+          {
+            "id": "fp00017_q3__orig",
+            "image": "images/fp00017_bed29a__orig.png",
+            "question": "Which rooms can you walk into directly from the Dining through a single door? List every such room (do not include 'outside').",
+            "gold": [
+              "Bedroom 2",
+              "Kitchen"
+            ],
+            "reply": "Kitchen"
+          }
+        ],
+        "extreme_room": [
+          {
+            "id": "fp00011_q3__orig",
+            "image": "images/fp00011_a73d5d__orig.png",
+            "question": "Which room has the largest floor area?",
+            "gold": "Bedroom 1",
+            "reply": "Living Room"
+          }
+        ],
+        "room_count": [
+          {
+            "id": "fp00017_q1__orig",
+            "image": "images/fp00017_bed29a__orig.png",
+            "question": "How many rooms are shown in this floor plan? Count every enclosed room, including bathrooms and stores.",
+            "gold": 6,
+            "reply": "5"
+          }
+        ],
+        "doors_of_room": [
+          {
+            "id": "fp00018_q1__orig",
+            "image": "images/fp00018_ccc7ba__orig.png",
+            "question": "How many doors open into the Bedroom 2? Count every door in its walls, including any door to the outside.",
+            "gold": 1,
+            "reply": "2"
+          }
+        ]
+      }
+    }
+  },
+  "image_minus_blind": {}
+}
