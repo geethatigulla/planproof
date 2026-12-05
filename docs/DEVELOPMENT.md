@@ -43,6 +43,7 @@ samples/                committed outputs with real Gemini replies (about 18 MB)
   labelfree_directions/ direction questions on turned copies
   labelfree_other/      the other nine families on turned, padded and JPEG copies
 scripts/make_samples.py rebuilds samples/ and examples/plans
+scripts/build_site.py   builds the read-only online copy of the web app (GitHub Pages)
 .github/workflows/      CI: tests, offline demo, verify samples
 Dockerfile              offline demo in a container
 ```

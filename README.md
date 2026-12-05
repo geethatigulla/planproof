@@ -21,6 +21,8 @@
 
 **Innodata AI Hackathon, Track 2 (Visual Task Factory).** Image family: architectural floor plans.
 
+<p align="center"><b><a href="https://geethatigulla.github.io/planproof/">Try it online</a></b>: the web app with saved results, read-only, nothing to install.</p>
+
 <a href="https://github.com/geethatigulla/planproof/releases/tag/demo"><img src="docs/img/video.jpg" alt="Watch the demo: 2 min 42 s, narrated, English" width="100%"></a>
 
 ## Quickstart
@@ -34,7 +36,7 @@ python -m planproof check examples/plans      # label-free check of any folder o
 python -m planproof audit                     # recompute every number in this README and docs/
 ```
 
-No API key? The web app and [`samples/run/dashboard.html`](samples/run/dashboard.html) show real `gemini-3.5-flash-lite` replies.
+No API key? The web app, its [online copy](https://geethatigulla.github.io/planproof/) and [`samples/run/dashboard.html`](samples/run/dashboard.html) show real `gemini-3.5-flash-lite` replies.
 
 <a id="architecture"></a>
 <img src="docs/img/architecture.png" alt="01 Architecture. One package, three engines: task factory, evaluation and label-free check, on a trust layer of verify, selftest, audit, CI and Docker." width="100%">
