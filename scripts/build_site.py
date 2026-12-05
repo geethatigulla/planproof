@@ -69,6 +69,9 @@ for s in sets:
 # files the page can show: images, dashboards and examples
 for top in ("samples", "examples"):
     shutil.copytree(SRC / top, OUT / "files" / top)
+fonts = SRC / "planproof" / "static" / "fonts"
+if fonts.is_dir():                       # the page loads them from fonts/, next to itself
+    shutil.copytree(fonts, OUT / "fonts")
 
 SHIM = r"""<style>#key{display:none!important}</style>
 <script>

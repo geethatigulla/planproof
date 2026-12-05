@@ -36,6 +36,8 @@ from .factory import ANSWER_FORMAT
 from .metamorphic import DEFAULT_QUESTIONS, DEFAULT_TRANSFORMS, IMAGE_EXT, TRANSFORMS
 
 PAGE = Path(__file__).with_name("static") / "ui.html"
+FONT_DIR = PAGE.parent / "fonts"            # Inter, Instrument Serif, JetBrains Mono (SIL OFL, licences alongside)
+FONTS = frozenset(p.name for p in FONT_DIR.glob("*.woff2"))
 SET_ROOTS = ("samples", "out")              # where task sets are looked for
 FILE_ROOTS = ("samples", "out", "examples")  # the only folders the page can read files from
 MAX_BODY = 80 * 1024 * 1024                 # one upload request
@@ -651,6 +653,9 @@ def make_handler(root: Path, jobs: Jobs):
                     self._send(200, PAGE.read_bytes(), "text/html; charset=utf-8",
                                {"Content-Security-Policy": "default-src 'self'; img-src 'self' data: blob:; "
                                 "style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'"})
+                elif u.path.startswith("/fonts/") and u.path[len("/fonts/"):] in FONTS:
+                    self._send(200, (FONT_DIR / u.path[len("/fonts/"):]).read_bytes(), "font/woff2",
+                               {"Cache-Control": "public, max-age=86400"})
                 elif u.path == "/api/status":
                     self._json(status(root))
                 elif u.path == "/api/overview":

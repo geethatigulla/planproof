@@ -27,7 +27,7 @@ planproof = "planproof.cli:main"
 packages = ["planproof"]
 
 [tool.setuptools.package-data]
-planproof = ["static/*.html"]
+planproof = ["static/*.html", "static/fonts/*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
