@@ -64,4 +64,4 @@ None to outputs. No task, image or answer in `out/` or `samples/` was edited by 
 - The code, tests and docs were written with **Claude Code** (Anthropic) as the coding assistant, directed and reviewed by the author.
 - **`gemini-3.5-flash-lite`** (Google) is the model under test.
 - The demo video: narration from a Microsoft neural text-to-speech voice (en-IN, via the open-source `edge-tts`), sound effects generated with Stable Audio, background music and pixel art made in code for this video. The web app footage is a screen recording of `python -m planproof ui`.
-- The README diagrams were drawn as Excalidraw scenes (editable sources in [diagrams/](diagrams/)); the screenshots are of `python -m planproof ui` and `samples/run/dashboard.html`.
+- The README graphics: diagrams drawn as Excalidraw scenes (editable sources in [diagrams/](diagrams/)), panels laid out in HTML with the Inter, Instrument Serif and JetBrains Mono fonts, and screenshots of `python -m planproof ui`.
