@@ -21,6 +21,8 @@
 
 **Innodata AI Hackathon, Track 2 (Visual Task Factory).** Image family: architectural floor plans.
 
+<a href="https://github.com/geethatigulla/planproof/releases/tag/demo"><img src="docs/img/video.jpg" alt="Watch the demo: 2 min 42 s, narrated, English" width="100%"></a>
+
 ## Quickstart
 
 ```bash
