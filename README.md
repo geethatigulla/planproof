@@ -6,6 +6,21 @@
 
 Innodata AI Hackathon 2026, Track 2 (Visual Task Factory). Image family: architectural floor plans.
 
+<p align="center">
+  <img src="docs/img/home.jpg" alt="The PlanProof web app home page: one plan in five copies, the model's answer changes between copies, stamped provably wrong" width="100%">
+</p>
+
+<p align="center">
+  <a href="#quickstart">Quickstart</a> ·
+  <a href="#architecture">Architecture</a> ·
+  <a href="#how-it-works">How it works</a> ·
+  <a href="#proof-the-answers-are-right">Proof</a> ·
+  <a href="#the-label-free-check">Label-free check</a> ·
+  <a href="#findings">Findings</a> ·
+  <a href="#web-app">Web app</a> ·
+  <a href="#documentation">Docs</a>
+</p>
+
 ## Quickstart
 
 ```bash
@@ -40,19 +55,22 @@ Construction and property software now asks AI models to read floor plans: count
 
 To trust these models you need test questions whose answers are known to be right. Hand-labelled plans are slow, expensive and sometimes wrong, and real plans can't be varied one knob at a time. PlanProof generates its own plans, so every fact is known before the image exists, and checks every answer again from the pixels. For images it didn't draw, it uses edits that cannot change the true answer, so a model can be caught being wrong even when nobody knows the right answer.
 
+## Architecture
+
+![PlanProof architecture: CLI and web app on top of three engines (task factory, evaluation, label-free check) and a trust layer (verify, selftest, audit, CI)](docs/diagrams/architecture.svg)
+
+One Python package, one module per step. The **task factory** makes plans and questions whose answers are proven. **Evaluation** asks a model, grades each reply by rules against the proven answer and writes reports. The **label-free check** works on any image, with no answer key. Under all three, a **trust layer** lets anyone re-check every claim: `verify`, `selftest`, `audit`, the test suite and CI. Module by module: [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md#repository-layout).
+
 ## How it works
 
-```
-seed ──► scene graph ──► renderer ──► PNG ──► pixel witness ──► agree? ──► task
-         (rooms, doors,                      (re-derives rooms,     │
-          windows, areas)                     doors, areas from     └─ no ► rejected
-                                              black pixels only)
-```
+![Task factory workflow: seed, scene graph, renderer, pixel witness; only questions where both agree become tasks, which then pass ambiguity guards, balancing and twins](docs/diagrams/factory.svg)
 
 - **10 question families, 7 skills:** counting rooms and doors, door paths, connected rooms, areas, largest room, compass directions, entrance room, and checking a printed total.
 - **6 difficulty knobs**, each recorded per task and pinnable: room count, printed sizes, abbreviated labels, north-arrow angle, image damage, extra doors.
 - **Minimal-pair twins:** a quarter of the plans get a copy with one door added or the printed total flipped, so the right answer changes and nothing else does.
 - **Balanced answers**, so guessing the common answer doesn't pay.
+
+![The 10 question families in the web app, each with the model's accuracy with and without the picture](docs/img/families.jpg)
 
 Details: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md).
 
@@ -69,6 +87,18 @@ Details: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md).
 | Saved logs | the full audit, the test run and a demo in a fresh clone: [docs/logs/](docs/logs/) |
 
 Known blind spot, stated rather than hidden: the pixel witness doesn't read text, so swapping two room labels isn't caught. No task, image or answer was edited by hand; `verify` proves it. Details and commands: [docs/VALIDATION.md](docs/VALIDATION.md).
+
+![Every validation check in the web app: repeatability, mutation test, the stated blind spot, no-picture run, shortcut baseline, tamper test, redlite, claims audit, test suite](docs/img/proof.jpg)
+
+## The label-free check
+
+![Label-free check workflow: one plan and question, answer-preserving copies, the model's answers, and the verdict](docs/diagrams/labelfree.svg)
+
+Real plans have no answer key, but some edits cannot change the true answer. If the model answers differently on two copies of the same plan, at least one answer is wrong, and the check knows it without a label. Agreement is not proof of a right answer: the answer-keyed sets and the no-image run cover that case.
+
+![A real example in the web app: the same door-count question on four copies of one plan gets three different answers](docs/img/labelfree.jpg)
+
+Run it on any folder of images with `python -m planproof check` ([below](#check-your-own-floor-plans-from-the-command-line)) or in the web app's **Check** view. Method and results: [docs/LABEL_FREE.md](docs/LABEL_FREE.md).
 
 ## Findings
 
@@ -88,7 +118,11 @@ Task set `out/run200`: 864 questions on 236 images, seed 7. Model: `gemini-3.5-f
 6. **One change, same answer.** On twin pairs it gets both right only 45% of the time and gives the *same* answer to both 50% of the time, although the correct answers differ.
 7. **The label-free check works beyond directions.** On 45 questions from the other nine families, the check flagged 23/45 as provably wrong without an answer key, and caught 23/25 of the real errors with 0 false alarm. Even a plain white border changed 9 of 45 answers ([docs/LABEL_FREE.md](docs/LABEL_FREE.md#other-question-types)).
 
-Full tables: `out/run200/report.md`. Charts and real mistakes: `out/run200/dashboard.html`.
+![The headline finding in the web app: 0/42 with the north arrow turned, 34/42 once the sheet is turned north-up](docs/img/finding.jpg)
+
+Full tables: `out/run200/report.md`. Charts and real mistakes: `out/run200/dashboard.html`. The committed sample set has its own self-contained dashboard, [`samples/run/dashboard.html`](samples/run/dashboard.html):
+
+![The self-contained dashboard of the committed sample set: headline numbers and accuracy per question family with and without the picture](docs/img/dashboard.jpg)
 
 ## Web app
 
@@ -105,6 +139,21 @@ A local app with three views:
 | **Check** | Run the label-free check on your own images: drop in up to 12 plans (or use the examples), tick or write questions, pick the edits and the model. The page shows the number of model calls before you start, and each verdict as the answers arrive. Red marks an answer that changed between copies. |
 | **Results** | Every task set in `samples/` and `out/`, including checks run in the app: accuracy per model and family, a task browser with each image, question, answer key and reply, the label-free verdicts, and *Verify repeatability*, which rebuilds a set from its seed and compares every hash. |
 
+<table>
+  <tr>
+    <td width="50%"><b>Check</b>: your images, questions and edits<br><img src="docs/img/check.jpg" alt="Check view: three example plans, three questions and the edits to apply"></td>
+    <td width="50%"><b>Results</b>: every task set on disk<br><img src="docs/img/results.jpg" alt="Results view: list of task sets with type, size and model runs"></td>
+  </tr>
+  <tr>
+    <td><b>Label-free verdicts</b>: red marks an answer that changed<br><img src="docs/img/results_check.jpg" alt="Label-free set in Results: 5 of 9 questions provably wrong, answers per copy"></td>
+    <td><b>Answer-keyed set</b>: accuracy per model and family<br><img src="docs/img/results_run.jpg" alt="Answer-keyed set in Results: accuracy per model and per family, and the task browser"></td>
+  </tr>
+  <tr>
+    <td><b>One verdict opened</b>: the copies side by side<br><img src="docs/img/results_verdict.jpg" alt="One provably wrong verdict opened: the original, turned, bordered and JPEG copies with the model's answer under each"></td>
+    <td><b>Task browser</b>: wrong answers only<br><img src="docs/img/results_tasks.jpg" alt="Task browser filtered to wrong answers: image, question, family, answer key and the model's reply"></td>
+  </tr>
+</table>
+
 **API key.** Get a Gemini key from [Google AI Studio](https://aistudio.google.com/apikey) and store it as an environment variable, then start (or restart) the app. The header shows whether a key was found.
 
 ```powershell
@@ -118,6 +167,8 @@ export GEMINI_API_KEY=...              # macOS / Linux, current shell
 For any OpenAI-compatible endpoint, set `OPENAI_API_KEY` and pick *OpenAI-compatible* in the app. Without a key, checks still make the edited copies so you can inspect them, and everything else works.
 
 **Security.** The server listens on 127.0.0.1 only and refuses requests from other hosts or sites. Keys stay in the environment: the page is told whether a key exists, never the key. Files are served only from `samples/`, `out/` and `examples/`, and the page loads nothing from other sites. Each rule has a test in `tests/test_ui.py`.
+
+![Web app architecture: the browser talks only to ui.py on 127.0.0.1, which serves files from samples/, out/ and examples/ and runs the pipeline; API keys go from the environment to models.py, never to the page](docs/diagrams/webapp.svg)
 
 ## Check your own floor plans from the command line
 
@@ -140,13 +191,14 @@ Each question is asked about the original and about turned, padded and JPEG copi
 | [docs/REDLITE.md](docs/REDLITE.md) | running PlanProof inside Innodata's redlite harness |
 | [docs/COMMANDS.md](docs/COMMANDS.md) | every command, environment variables, Docker |
 | [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) | setup, repository layout, samples, conventions |
+| [docs/diagrams/](docs/diagrams/) | the four diagrams as editable `.excalidraw` files (open them at [excalidraw.com](https://excalidraw.com)) and SVG |
 
 ## Repository
 
 ```
 planproof/   the package (one module per step; see docs/DEVELOPMENT.md), web UI in ui.py + static/
 tests/       pytest suite, no API key needed
-docs/        documentation
+docs/        documentation; diagrams/ holds the Excalidraw sources, img/ the screenshots
 examples/    plan images and a questions file for `check`
 samples/     a small committed run with real Gemini replies
 scripts/     make_samples.py rebuilds samples/
